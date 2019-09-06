@@ -1,6 +1,6 @@
 ```
 drop table employee_recurring_expense;
-drop table employee_settings;
+drop table employee_setting;
 drop table expense;
 drop table income;
 drop table user_organization;

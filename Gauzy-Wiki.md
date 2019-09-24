@@ -1,5 +1,3 @@
-# Gauzy Wiki
-
 ## For end-users
 * [**About**](https://github.com/ever-co/gauzy/wiki/About-Gauzy)
 * [**How to use Gauzy**](https://github.com/ever-co/gauzy/wiki/How-to-use-Gauzy)

@@ -3,7 +3,7 @@
 ## For "Gauzy" adopters
 * [**About Gauzy**](https://github.com/ever-co/gauzy/wiki/About-Gauzy)
 * [**Recommended Books**](https://github.com/ever-co/gauzy/wiki/%22Gauzy%22-Recommended-Books)
-* [**How to use Gauzy**](https://github.com/ever-co/gauzy/wiki/How-to-use-Gauzy)
+* [**How to use**](https://github.com/ever-co/gauzy/wiki/How-to-use-Gauzy)
 
 ## Technical Docs
 

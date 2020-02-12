@@ -1,10 +1,21 @@
 ```
+drop table "time-off-policy_employee";
+drop table "time-off-policy";
+drop table role_permissions;
+drop table proposal;
+drop table invite_organization_clients;
+drop table invite_organization_departments;
+drop table invite_organization_projects;
+drop table invite;
 drop table employee_recurring_expense;
 drop table employee_setting;
 drop table expense;
 drop table income;
 drop table user_organization;
 drop table organization_team_employee;
+drop table organization_clients_employee;
+drop table organization_department_employee;
+drop table organization_project_employee;
 drop table employee;
 drop table organization_teams;
 drop table organization_recurring_expense;
@@ -16,4 +27,6 @@ drop table organization_vendors;
 drop table organization;
 drop table "user";
 drop table role;
+drop table countries;
+drop table "email-templates";
 ```

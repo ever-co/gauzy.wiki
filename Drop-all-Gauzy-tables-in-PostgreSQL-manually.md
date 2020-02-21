@@ -28,5 +28,8 @@ drop table organization;
 drop table "user";
 drop table role;
 drop table countries;
-drop table "email-templates";
+drop table "email_template";
+drop table email;
+drop table tags;
+drop table tenants;
 ```

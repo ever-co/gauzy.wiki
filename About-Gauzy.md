@@ -6,7 +6,10 @@ Ruslan, 20 May 2019
 
 ## Who (will) use Gauzy and Why
 
-Gauzy created for IT Service companies (agencies), where the engineering department employee receives monthly bonuses based on company profits generated from employee work for company clients. We believe it's a better way to distribute profits fairly with employees compared to other solutions and it should dramatically increase employees' motivation and decrease turnover!
+**Gauzy is for believers in transparency and fairness!**  
+It's for those who prefer to work more and get paid more! Those who work smart, not necessarily hard.
+
+Gauzy was initially created for IT Service companies (agencies), where the engineering department employee receives monthly bonuses based on company profits generated from employee work for company clients. We believe it's a better way to distribute profits fairly with employees compared to other solutions and it should dramatically increase employees' motivation and decrease turnover!
 
 Alternatives analysis:
 

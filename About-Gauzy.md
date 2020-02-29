@@ -17,7 +17,9 @@ Alternatives analysis:
 
 -   Some solutions such as _yearly_ bonuses are good and simple, but they value usually related very little to employee performance (who is doing such evaluation and how?), which is very hard to evaluate fairly over a year of the work period. More so, it's common to pay some fixed bonuses (e.g. a monthly salary value paid once a year). More so, in modern engineering, it is possible to gain significant skills growth over shorter periods than one year and having monthly recalculated bonuses will provide employees with faster income increase... That should motivate employees to learn new (or upgrade existed) skills as quickly as possible to be able to get bigger bonuses next month, not a year! (e.g. “if I learn new skill/tool/platform/framework now, I will be able to get \$X more per hour from our company clients and so my bonus will be bigger next month!”). So, there is going to be a direct correlation between employee skills changes and bonus value paid on a monthly basis!
 
-#### We believe Gauzy Platform will make our own agency more transparent & fair to our own employees (and customers too). For now, we consider Gauzy as our internal _experiment_, which we hope other companies will join if it proves itself to be at least some sort of success! ;) So, running IT Agency? Join the "Gauzy" revolution now!
+#### We believe Gauzy Platform will make our own agency more transparent & fair to our own employees (and customers too). For now, we consider Gauzy as our internal _experiment_, which we hope other companies will join if it proves itself to be at least some sort of success! ;) 
+
+So, running an IT Agency? Join the "Gauzy" revolution now!
 
 ## Who (will) NOT use Gauzy and Why
 -  it's not for an agency which hides rates from own employees (rates which customers paying for employees work)

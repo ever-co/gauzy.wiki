@@ -4,6 +4,30 @@
 
 Ruslan, 20 May 2019
 
+## Overview
+
+What Gauzy will support for Transparency:
+- sharing important company (or freelance) business metrics with customers, employees and contractors
+- sharing employees' compensation and bonus amounts ("open salaries", yeah!)
+- sharing equipment easy between employees (e.g. company cars or guest house)
+- sharing time tracking information with customers
+- sharing information easy between employees (e.g. who working on what, announcements and so on)
+
+What Gauzy will support for Fairness:
+- fair employees compensations (bonuses/profits sharing)
+- fair clients billing (strictly based on employees/freelancers time tracking information and public price lists)
+
+Why do we believe Transparency and Fairness are important?
+- "... It's More Important To Be Nice!" (to customers, partners, employees, contractors ...)
+- Establishes Trust and Expands Relationships
+- Increases Productivity, Engagement and Commitment
+- Increases Motivation and Loyalty, Decrease Turnover
+
+So:
+-   **Open-Source Software** solving **fair sharing of technology**.
+-   **Stock Options** solving **fair sharing of profits _in the future_**.
+-   **Gauzy Platform** solving **fair and transparent sharing of business and profits _today_**. 
+
 ## Who (will) use Gauzy and Why
 
 **Gauzy is for believers in transparency and fairness!**  

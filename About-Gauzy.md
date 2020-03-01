@@ -28,6 +28,13 @@ So:
 -   **Stock Options** solving **fair sharing of profits _in the future_**.
 -   **Gauzy Platform** solving **fair and transparent sharing of business and profits _today_**. 
 
+Gauzy supports following schemas for Employee (company worker, contractor or freelancer) Bonus calculations:
+
+-  **Profit-based**, when employees get bonuses based on company profits from work done by a given employee or team.
+
+-  **Revenue-based**, when employees get bonuses based on company revenue (gross income) from work done by given employee or team.
+
+
 ## Who (will) use Gauzy and Why
 
 **Gauzy is for believers in transparency and fairness!**  

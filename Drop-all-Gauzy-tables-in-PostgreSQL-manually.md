@@ -10,6 +10,7 @@ drop table invite;
 drop table employee_recurring_expense;
 drop table employee_setting;
 drop table "employee_employment_types";
+drop table "employment_types";
 drop table expense;
 drop table income;
 drop table user_organization;

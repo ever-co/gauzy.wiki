@@ -20,6 +20,7 @@ drop table "employment_types";
 drop table expense;
 drop table income;
 drop table user_organization;
+drop table organization_employee_level;
 drop table organization_team_employee;
 drop table organization_clients_employee;
 drop table organization_department_employee;

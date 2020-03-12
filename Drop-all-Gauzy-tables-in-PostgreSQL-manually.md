@@ -1,4 +1,10 @@
 ```
+drop table tags_employee;
+drop table tags_expense;
+drop table tags_income;
+drop table tags_organizations;
+drop table tags_user;
+drop table tags_employee;
 drop table "time-off-policy_employee";
 drop table "time-off-policy";
 drop table role_permissions;
@@ -18,7 +24,6 @@ drop table organization_team_employee;
 drop table organization_clients_employee;
 drop table organization_department_employee;
 drop table organization_project_employee;
-drop table tags_employee;
 drop table employee;
 drop table organization_teams;
 drop table organization_recurring_expense;

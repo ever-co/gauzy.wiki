@@ -19,6 +19,7 @@ drop table "employee_employment_types";
 drop table "employment_types";
 drop table expense;
 drop table income;
+drop table equipment;
 drop table user_organization;
 drop table organization_employee_level;
 drop table organization_team_employee;

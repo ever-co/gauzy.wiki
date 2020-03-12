@@ -26,6 +26,7 @@ drop table organization_team_employee;
 drop table organization_clients_employee;
 drop table organization_department_employee;
 drop table organization_project_employee;
+drop table tasks;
 drop table employee;
 drop table organization_teams;
 drop table organization_recurring_expense;

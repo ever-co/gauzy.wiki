@@ -17,6 +17,7 @@ drop table employee_setting;
 drop table employee_employment_type;
 drop table employment_type;
 drop table expense;
+drop table expense_category;
 drop table income;
 drop table equipment_shares_employees;
 drop table equipment_shares_teams;

@@ -14,7 +14,6 @@ drop table invite_organization_project;
 drop table invite;
 drop table employee_recurring_expense;
 drop table employee_setting;
-drop table employment_type;
 drop table expense;
 drop table expense_category;
 drop table income;

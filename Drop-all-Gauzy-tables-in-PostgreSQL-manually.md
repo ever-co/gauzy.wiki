@@ -1,4 +1,6 @@
 ```
+drop table invoice_item;
+drop table invoice;
 drop table tag_employee;
 drop table tag_expense;
 drop table tag_income;

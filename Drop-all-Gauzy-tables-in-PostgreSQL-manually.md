@@ -34,6 +34,7 @@ drop table activity;
 drop table time_slot;
 drop table time_log;
 drop table timesheet;
+DROP TABLE tag_task;
 drop table task;
 drop table organization_employment_type_employee;
 drop table organization_employment_type;

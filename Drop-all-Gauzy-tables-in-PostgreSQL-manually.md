@@ -55,5 +55,16 @@ drop table country;
 drop table "email_template";
 drop table email;
 drop table tag;
+DROP TABLE candidate_source;
+DROP TABLE integration_map;
+DROP TABLE integration_setting;
+DROP TABLE integration;
+DROP TABLE product_option;
+DROP TABLE product_variant_price;
+DROP TABLE product_variant_settings;
+DROP TABLE product_variant;
+DROP TABLE product;
+DROP TABLE product_type;
+DROP TABLE product_category;
 drop table tenant;
 ```

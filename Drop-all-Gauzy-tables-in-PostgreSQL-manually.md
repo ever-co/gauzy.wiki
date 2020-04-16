@@ -43,6 +43,8 @@ drop table organization_recurring_expense;
 drop table organization_department;
 drop table organization_project;
 drop table organization_client;
+DROP TABLE tag_candidate;
+drop table candidate;
 drop table organization_position;
 drop table organization_vendor;
 drop table organization;

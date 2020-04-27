@@ -82,7 +82,6 @@
   **I.e:** `2020-05-27 10:00:00` to `2020-05-27 10:10:00`, `2020-05-27 10:10:00` to `2020-05-27 10:20:00`, `2020-05-27 10:20:00` to `2020-05-27 10:30:00` ...
 
 - We have not defined relation between timeslots and timelogs because maybe possible one timeslot has multiple logs.
-
   **I.e:** Assume below is the timelogs. So in this case the timeslot `2020-05-27 10:00:00 - 2020-05-27 10:10:00` has two timelogs.
     
     `2020-05-27 09:00:00 - 2020-05-27 10:04:00`

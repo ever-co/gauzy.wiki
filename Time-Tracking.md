@@ -4,20 +4,21 @@
 
 
 ## TimeSheet
-
-  employeeId
-  approvedById
-  duration
-  keyboard
-  mouse
-  overall
-  startedAt
-  stoppedAt
-  approvedAt
-  submittedAt
-  lockedAt
-  isBilled
-  status
+	
+	id
+	employeeId
+	approvedById
+	duration
+	keyboard
+	mouse
+	overall
+	startedAt
+	stoppedAt
+	approvedAt
+	submittedAt
+	lockedAt
+	isBilled
+	status
 
 
 - Timesheet is Weekly weekly time sheet. It has average of the keyboard, mouse and activity.
@@ -26,7 +27,8 @@
 
 
 ## TimeLogs
-
+	
+	id
 	employeeId
 	timesheetId
 	projectId
@@ -48,7 +50,8 @@
 
 
 ## TimeSlots
-
+	
+	id
 	employeeId
 	duration
 	keyboard
@@ -80,12 +83,12 @@
 	keyboard
 	datetime
 
-- Store munutes activity of the time slots.
+- Store minutes activity of the timeslots.
 
 
 
 ## Screenshots
-
+	id
 	timeSlotId
 	fullUrl
 	thumbUrl
@@ -96,7 +99,7 @@
 
 
 ## Activity
-
+	id
 	title
 	data
 	duration

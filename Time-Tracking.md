@@ -2,65 +2,23 @@
 
 **Note :** Date and time will be in UTC timezone. 
 
-### timesheet
-
-    employeeId
-    approvedById
-    duration
-    keyboard
-    mouse
-    overall
-    startedAt
-    stoppedAt
-    approvedAt
-    submittedAt
-    lockedAt
-    isBilled
-    status
-
-
-###  time_log
-
-    employeeId
-    timesheetId
-    projectId
-    taskId
-    clientId
-    startedAt
-    stoppedAt
-    logType
-    description
-    duration
-    isBillable
-    deletedAt
-
-### time_slot
-
-    employeeId
-    duration
-    keyboard
-    mouse
-    overall
-    startedAt
-    stoppedAt
-
-### screenshot
-
-    timeSlotId
-    fullUrl
-    thumbUrl
-    recordedAt
-
-### activity
-
-    title
-    data
-    duration
-    type
-
-
 
 ## TimeSheet
+
+  employeeId
+  approvedById
+  duration
+  keyboard
+  mouse
+  overall
+  startedAt
+  stoppedAt
+  approvedAt
+  submittedAt
+  lockedAt
+  isBilled
+  status
+
 
 - Timesheet is Weekly weekly time sheet. It has average of the keyboard, mouse and activity.
 - Timesheet has status like `pending`, `approved`, `rejected` and etc...
@@ -69,6 +27,20 @@
 
 ## TimeLogs
 
+	employeeId
+	timesheetId
+	projectId
+	taskId
+	clientId
+	startedAt
+	stoppedAt
+	logType
+	description
+	isBillable
+	deletedAt
+	duration -> This is not column, it will virtually calculated when fetch
+
+
 - Timelogs is logs when start timer and when stop timer. Timelog store priorities like `bailable`, `project`, `task`, `client`, `description` and `employee`
 
  **I.e:** `2020-05-27 10:00:00` to `2020-05-27 13:00:00`, `2020-05-27 14:00:00` to `2020-05-27 18:00:00` ...
@@ -76,6 +48,15 @@
 
 
 ## TimeSlots
+
+	employeeId
+	duration
+	keyboard
+	mouse
+	overall
+	startedAt
+	stoppedAt -> This is not column, it will virtually calculated when fetch, Will add 10 minutes in startedAt.
+
 
 - Timeslots is 10 min slot for the time taking. 
 
@@ -91,12 +72,36 @@
 
 
 
+## TimeSlotMinutes
+
+	id
+	timeslotId
+	mouse
+	keyboard
+	datetime
+
+- Store munutes activity of the time slots.
+
+
+
 ## Screenshots
+
+	timeSlotId
+	fullUrl
+	thumbUrl
+	recordedAt
+
 
 - Store path of the screenshot and it has many to one relation with Timeslot.
 
 
 ## Activity
+
+	title
+	data
+	duration
+	type
+
 
 - `app` and `url` activity will be store in two different rows.
 - it has many to one relation with Timeslot.

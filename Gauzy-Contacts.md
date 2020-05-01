@@ -48,4 +48,5 @@ See https://github.com/ever-co/gauzy/wiki/Users-vs-Employees for more informatio
 - "employee" table used to store Employees
 - "candidate" table used to store Candidates (which at some point may become employees)
 - "contacts" table used to store common contact related fields (e.g. Name if it's business, First + Last Name if it's Person, Address, etc)
-- "organization_contact" table (rename from "organization_client") used to store the Clients, Customers, and Leads. We need to add ContactType enum with values like "Client", "Customer", "Lead"
+- "organization_contact" table (renamed from "organization_client") used to store the Clients, Customers, or Leads records. We need to add ContactType enum with values like "Client", "Customer", "Lead".
+- "organization_contact_employee" table (renamed from "organization_client_employee") used to store employees from organizations who are working on some client/customer projects or communicate with the client / customer / leads. 

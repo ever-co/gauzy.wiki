@@ -12,6 +12,7 @@
 * [How to Drop all Gauzy tables in PostgreSQL manually](https://github.com/ever-co/gauzy/wiki/Drop-all-Gauzy-tables-in-PostgreSQL-manually)
 * [Users vs Employees](https://github.com/ever-co/gauzy/wiki/Users-vs-Employees)
 * [Time Tracking](https://github.com/ever-co/gauzy/wiki/Time-Tracking)
+* [State Management with Akita](https://github.com/ever-co/gauzy/wiki/State-Management-with-Akita)
 
 ## Our Services
 

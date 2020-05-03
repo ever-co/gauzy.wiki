@@ -1,5 +1,3 @@
-# State Management with Akita
-
 Previously Gauzy has its own App State Management using BehaviorSubject from RxJS which is nothing wrong. However, at anytime we are not so sure about what is in the "State", to fix that, a very simple and easy to use State Management library [Akita](https://github.com/datorama/akita) is applied, and no worry, no breaking changes at all, at least yet to found. (** except adding new library, so kindly run `yarn install` if use not yet do so.
 
 To view the state, kindly install this [ReduxDevTools Chrome Extension](https://chrome.google.com/webstore/detail/redux-devtools/lmhkpmbekcpmknklioeibfkpmmfibljd?hl=en).

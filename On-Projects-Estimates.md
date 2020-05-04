@@ -1,4 +1,4 @@
-# Some thoughts on Projects Cost Estimates
+# Some thoughts on Projects Cost Estimates and Fixed Costs projects
 
 Our agency never worked on large scale fixed-cost projects...
 However, recently we start getting a lot of requests to submit ballpark estimates for some medium or large projects and we want to summarize our view and experience on that here. 

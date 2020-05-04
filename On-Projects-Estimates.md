@@ -21,15 +21,22 @@ Of course, such considerations will push the agency to always increase the size 
 
 In any case, all of those scenarios look not fair to us for one of the sides: it's the agency who will work for free (and be a fool) OR it's the client who will overpay (and be a fool).
 
-## How we think it can work
+## How we think it can work for fixed cost projects
 
 We believe that in order to estimate something well, you need to have very good planning (1)
 OR you need to have experience building exactly the same thing with exactly the same team in the past (2). 
 
-The first (1) usually did not happen because customers don't want to pay for such planning before they select an agency or even after they select it for a given project. The customer interest is always to get an estimate without paying and till today we found only few customers who agree to pay us per hour to do the required research and provide estimates for the whole project (in all cases it was small scale projects... probably because otherwise the research phase will be weeks, not hours or days). 
+The first (1) usually did not happen because customers don't want to pay for such planning before they select an agency or even after they select it for a given project. The customer interest is always to get an estimate without paying and till today we found only a few customers who agree to pay us per hour to do the required research and provide estimates for the whole project (in all cases it was small scale projects... probably because otherwise the research phase will be weeks, not hours or days). 
 
 The second (2) is not realistic because almost all software projects are different and even if on the surface projects could look very similar when you Digg inside it becomes clear that it's small changes that lead to huge differences in the timeline and associated costs.
 
 So how can we make it work, we - agency AND client, together:
 - the client should do required research and document project requirements/features/user stories well enough before estimation start
 - select one agency and pay per hour to help with research and get estimates and the client can make it clear that it's not decided who will execute the whole project later. That will allow the agency to provide real, not fake estimates and still get paid for all that research efforts. 
+
+## How we working today
+
+For now, we accept only per hour based projects, unless it's something very simple and we did exactly the same before.
+We say no to some clients that way, but we stay on the safe side - we work efficiently and bill exactly for an hour many hours it takes to finish given project, not how much we think it will take (read: lots of $$$) or how many clients want to pay for it (read: "made me a clone of Facebook for $100 please"). 
+
+That proves to be a very successful strategy for us. Our agency <https://upwork.com/ag/ever> grows to more than 25 developers by now and growth continues exponentially. Think we were able to do it exactly because we say NO to all prospects who describe the project in few sentences ("I need a social network where it's possible to share images, videos, comments, blog posts, have groups, have apps platform, have news feed, scale to 1 bil users, i.e. like fb.com") and want "fixed cost estimate" from 100s of stupid agencies before they maybe select 1 to execute. By saying NO to such clients we were able to focus on great clients who understand what it means to build great software and great products OR who open to learning that from us and, of course, who ready to trust us.

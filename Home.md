@@ -19,7 +19,14 @@
 Our [Bulgarian R&D company](https://www.linkedin.com/company/ever-technologies) doing services for different customers only on per hour bases.  
 Please see our agency <https://upwork.com/ag/ever>, where you can easily invite us to work on your amazing projects.
 
-In order to better understand how we work, feel free to read following:
+In order to better understand how we work, feel free to read the following:
 
 * [On Projects Estimates](https://github.com/ever-co/gauzy/wiki/On-Projects-Estimates)
 * [On Design Estimates](https://github.com/ever-co/gauzy/wiki/On-Design-Estimates)
+
+## Work with us on our projects
+
+We constantly looking for great engineers who can work (paid of course) on our open-source projects on acceptable rates and with great performance. 
+
+You will find more information about the projects and the required skills/experience below:
+- [Work on our projects as a Freelancer / Contractor](https://github.com/ever-co/gauzy/wiki/Work-on-our-projects-as-a-Freelancer-(Contractor))

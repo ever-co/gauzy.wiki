@@ -77,4 +77,8 @@ drop table if exists "time-off-policy_employee" cascade;
 drop table if exists "equipment_shares_employees" cascade;
 drop table if exists "tag_candidate" cascade;
 drop table if exists "tag_income" cascade;
+drop table if exists "tag_expense" cascade;
+drop table if exists "appointment_employees" cascade;
+drop table if exists "candidate_interview" cascade;
+drop table if exists "employee_appointment" cascade;
 ```

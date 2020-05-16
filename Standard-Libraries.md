@@ -21,4 +21,4 @@ Underscore.js for object and array related utilities.
 
 A neat way to unsubscribe from observables when the component destroyed.
 
-[Document](https://github.com/ngneat/until-destroy/#use-with-ivy)
+[Document](https://github.com/ngneat/until-destroy/#use-with-view-engine-pre-ivy)

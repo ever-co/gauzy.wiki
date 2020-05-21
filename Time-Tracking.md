@@ -37,7 +37,7 @@
 	startedAt
 	stoppedAt
 	logType
-        source -> In the column save source of the time log Like (Web Timer, Desktop, Mobile, third-party app name and etc...)
+    source -> In the column save source of the time log Like (Web Timer, Desktop, Mobile, third-party app name and etc...)
 	description
 	isBillable
 	deletedAt

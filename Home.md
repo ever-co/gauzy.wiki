@@ -13,7 +13,8 @@
 * [Users vs Employees](https://github.com/ever-co/gauzy/wiki/Users-vs-Employees)
 * [Time Tracking](https://github.com/ever-co/gauzy/wiki/Time-Tracking)
 * [State Management with Akita](https://github.com/ever-co/gauzy/wiki/State-Management-with-Akita)
-* [Guidelines on header selectors](https://github.com/ever-co/gauzy/wiki/Header-Selectors)
+* [Guidelines for header selectors](https://github.com/ever-co/gauzy/wiki/Guidelines-for-Header-Selectors)
+
 ## Our Services
 
 Our [Bulgarian R&D company](https://www.linkedin.com/company/ever-technologies) doing services for different customers only on per hour bases.  

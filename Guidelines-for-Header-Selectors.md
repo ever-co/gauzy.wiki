@@ -4,6 +4,7 @@ On the header, Gauzy has three dropdowns for changing/selecting the Date, Organi
 This allows the user to select the organization for which all actions would be performed / data would be shown. 
 1. The list of employees in the Employee selector will also depend on the Organization selected.
 2. This selector should only show those Organizations to which the logged-in user has access.
+3. We should not use an organization selector anywhere in the pages.
 
 ### Employee Selector
 This selector defines the Employee for which data is shown in the pages below. 

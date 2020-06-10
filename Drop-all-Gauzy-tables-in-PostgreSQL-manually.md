@@ -100,4 +100,17 @@ drop table if exists "help_center_menu" cascade;
 drop table if exists "product_type_translation" cascade;
 drop table if exists "tag_event_type" cascade;
 drop table if exists "tag_organization_team" cascade;
+drop table if exists "candidate_personal_qualities" cascade;
+drop table if exists "payment" cascade;
+drop table if exists "product_category_translation" cascade;
+drop table if exists "product_variant_options_product_option" cascade;
+drop table if exists "tag_organization_client" cascade;
+drop table if exists "tag_organization_department" cascade;
+drop table if exists "tag_organization_employee_level" cascade;
+drop table if exists "tag_organization_employment_types" cascade;
+drop table if exists "tag_organization_expense_categories" cascade;
+drop table if exists "tag_organization_position" cascade;
+drop table if exists "tag_organization_project" cascade;
+drop table if exists "tag_organization_vendor" cascade;
+drop table if exists "tag_payment" cascade;
 ```

@@ -85,7 +85,7 @@ drop table if exists "approval_policy" cascade;
 drop table if exists "availability_slots" cascade;
 drop table if exists "candidate_interviews" cascade;
 drop table if exists "candidate_interviewers" cascade;
-drop table if exists "eventType" cascade;
+drop table if exists "event_type" cascade;
 drop table if exists "integration_integration_type" cascade;
 drop table if exists "integration_tenant" cascade;
 drop table if exists "integration_type" cascade;

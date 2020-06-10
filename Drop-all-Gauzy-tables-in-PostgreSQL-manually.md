@@ -96,7 +96,7 @@ drop table if exists "tag_invoice" cascade;
 drop table if exists "tag_proposal" cascade;
 drop table if exists "task_employee" cascade;
 drop table if exists "task_team" cascade;
-drop table if exists "email-sent" cascade;
+drop table if exists "email_sent" cascade;
 drop table if exists "help_center_menu" cascade;
 drop table if exists "product_type_translation" cascade;
 drop table if exists "tag_event_type" cascade;

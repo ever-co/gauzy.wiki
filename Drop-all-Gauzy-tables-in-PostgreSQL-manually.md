@@ -91,7 +91,6 @@ drop table if exists "integration_tenant" cascade;
 drop table if exists "integration_type" cascade;
 drop table if exists "request_approval" cascade;
 drop table if exists "request_approval_employee" cascade;
-drop table if exists "tag_eventType" cascade;
 drop table if exists "tag_invoice" cascade;
 drop table if exists "tag_proposal" cascade;
 drop table if exists "task_employee" cascade;

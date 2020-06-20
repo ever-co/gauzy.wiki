@@ -1,5 +1,3 @@
-# Debugging Gauzy Backend
-
 ## How to debug Gauzy backend using VS Code?
 1. Run the Gauzy API using `yarn start:api` command.
 2. To start debugging, bring up the Run view, select the Run icon in the Activity Bar on the side of VS Code. You can also use the keyboard shortcut( macOS: `⇧⌘D`, Windows: `Ctrl+Shift+D`)

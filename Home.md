@@ -11,6 +11,7 @@
 * [How to use Nx](https://github.com/ever-co/gauzy/wiki/How-to-use-Nx)
 * [How to Drop all Gauzy tables in PostgreSQL manually](https://github.com/ever-co/gauzy/wiki/Drop-all-Gauzy-tables-in-PostgreSQL-manually)
 * [Users vs Employees](https://github.com/ever-co/gauzy/wiki/Users-vs-Employees)
+* [Contacts in Gauzy](https://github.com/ever-co/gauzy/wiki/Gauzy-Contacts)
 * [Time Tracking](https://github.com/ever-co/gauzy/wiki/Time-Tracking)
 * [State Management with Akita](https://github.com/ever-co/gauzy/wiki/State-Management-with-Akita)
 * [Guidelines for header selectors](https://github.com/ever-co/gauzy/wiki/Guidelines-for-Header-Selectors)

@@ -16,6 +16,7 @@
 * [State Management with Akita](https://github.com/ever-co/gauzy/wiki/State-Management-with-Akita)
 * [Guidelines for header selectors](https://github.com/ever-co/gauzy/wiki/Guidelines-for-Header-Selectors)
 * [Authentication & Authorization](https://github.com/ever-co/gauzy/wiki/Authentication-&-Authorization-in-Gauzy)
+* [Debugging Gauzy Backend](https://github.com/ever-co/gauzy/wiki/Debugging-Gauzy-Backend)
 
 ## Our Services
 

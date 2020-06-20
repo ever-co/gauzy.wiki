@@ -1,6 +1,6 @@
 # Work on our projects
 
-We constantly looking for great engineers who can work (paid of course) on our open-source projects on acceptable rates and with great performance. In this post, you will find more information about the projects and requirements/skills needed to work on them.
+We constantly looking for great engineers who can work (paid of course) on our open-source projects on acceptable rates and with great performance. In this post, you will find more information about the projects and requirements/skills needed to work on them. In addition, check dedicated repo with more detailed information and available positions - https://github.com/ever-co/jobs
 
 # Projects overview
 
@@ -37,4 +37,4 @@ So if you not sure, better to not apply, but if you think you can pull it off, c
 
 # How to apply
 
-Send an email with your CV or link to Github/Gitlab/Bitbucket into jobs@ever.co
+Review https://github.com/ever-co/jobs for available positions and send an email with your CV or link to your Github/Gitlab/Bitbucket profile into jobs@ever.co

@@ -32,4 +32,5 @@ In order to better understand how we work, feel free to read the following:
 We constantly looking for great engineers who can work (paid of course) on our open-source projects on acceptable rates and with great performance. 
 
 You will find more information about the projects and the required skills/experience below:
-- [Work on our projects as a Freelancer / Contractor](https://github.com/ever-co/gauzy/wiki/Work-on-our-projects-as-a-Freelancer-(Contractor))
+- [General information about work on our projects as a Freelancer / Contractor](https://github.com/ever-co/gauzy/wiki/Work-on-our-projects-as-a-Freelancer-(Contractor))
+- [More detailed information and available positions](https://github.com/ever-co/jobs)

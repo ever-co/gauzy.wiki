@@ -5,3 +5,5 @@
 4. Debug the backend at breakpoints. 
 
 For more details, read [VS Code official documentation on debugging](https://code.visualstudio.com/docs/editor/debugging#_debug-actions)
+
+See https://www.screencast.com/t/ri9RU0rsIbN and https://github.com/ever-co/gauzy/pull/1480

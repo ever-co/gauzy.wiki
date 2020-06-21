@@ -115,4 +115,12 @@ drop table if exists "tag_organization_position" cascade;
 drop table if exists "tag_organization_project" cascade;
 drop table if exists "tag_organization_vendor" cascade;
 drop table if exists "tag_payment" cascade;
+drop table if exists "goal" cascade;
+drop table if exists "key_result" cascade;
+drop table if exists "knowledge_base" cascade;
+drop table if exists "language" cascade;
+drop table if exists "organization_awards" cascade;
+drop table if exists "organization_languages" cascade;
+drop table if exists "pipeline" cascade;
+
 ```

@@ -122,5 +122,12 @@ drop table if exists "language" cascade;
 drop table if exists "organization_awards" cascade;
 drop table if exists "organization_languages" cascade;
 drop table if exists "pipeline" cascade;
-
+drop table if exists "candidate_criterion_rating" cascade;
+drop table if exists "goal_time_frame" cascade;
+drop table if exists "key_result_update" cascade;
+drop table if exists "knowledge_base_article" cascade;
+drop table if exists "request_approval_team" cascade;
+drop table if exists "stage" cascade;
+drop table if exists "time_slot_minutes" cascade;
+drop table if exists "time_slot_time_logs" cascade;
 ```

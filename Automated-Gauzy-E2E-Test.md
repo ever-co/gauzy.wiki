@@ -1,6 +1,9 @@
+## Prerequisite
+Gauzy API should be running in backend
+1. To start Gauzy API, Run the Gauzy API using `yarn run start:api` command.
+
 ## How to run gauzt-e2e test ?
-1. Run the Gauzy API using `yarn run start:api` command.
-2. To start e2e test , Run `yarn run e2e' command.
+1. To start e2e test , Run `yarn run e2e' command.
 
 ## Failed screenshot and video
 1. Goto '..\gauzy\dist\out-tsc\apps\gauzy-e2e'

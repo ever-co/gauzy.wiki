@@ -51,9 +51,10 @@
 
 
 ## TimeSlotTimeLogs
-  id	
-  timeSlotId
-  timeLogsId
+
+    id	
+    timeSlotId
+    timeLogsId
 
 - Many to many relation between Timelogs and Timeslots.	
 
@@ -98,28 +99,30 @@
 
 
 ## Screenshots
-  id
-  timeSlotId
-  fullUrl
-  thumbUrl
-  recordedAt
-  deletedAt
+
+    id
+    timeSlotId
+    fullUrl
+    thumbUrl
+    recordedAt
+    deletedAt
 
 
 - Store path of the screenshot and it has many to one relation with Timeslot.
 
 
 ## Activity
-  id
-  employeeId
-  projectId
-  taskId
-  title
-  date
-  duration
-  type
-  source
-  deletedAt
+
+    id
+    employeeId
+    projectId
+    taskId
+    title
+    date
+    duration
+    type
+    source
+    deletedAt
 
 
 - `app` and `url` activity will be store in two different rows.

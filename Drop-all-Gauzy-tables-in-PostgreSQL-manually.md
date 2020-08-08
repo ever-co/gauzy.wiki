@@ -135,6 +135,7 @@ drop table if exists "deal" cascade;
 drop table if exists "equipment_sharing_policy" cascade;
 drop table if exists "estimate_email" cascade;
 drop table if exists "goal_kpi" cascade;
+drop table if exists "goal_general_setting" cascade;
 drop table if exists "invite_organization_contact" cascade;
 drop table if exists "knowledge_base_author" cascade;
 drop table if exists "organization_contact" cascade;

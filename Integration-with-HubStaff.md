@@ -1,4 +1,4 @@
-# Integration with HubStaff
+# Setup HubStaff App
 
 In order to integrate with [HubStaff](https://developer.hubstaff.com), a new App should be created in your HubStaff account to retrieve OAuth Client ID and Client Secret. 
 

@@ -1,0 +1,30 @@
+## Desktop App Setup
+
+-   Download Gauzy Desktop App for your OS from <https://github.com/ever-co/gauzy/releases/tag/v0.1.0>
+-   Setup Gauzy Desktop App and run it
+-   You can select all defaults, i.e. "Integrated" mode, "SQlite" DB, and "Default" port (that set port 5620 value for API). Click "Save" and after a couple of seconds (minutes), it will create a local SQLite DB
+-   Gauzy Desktop App is ready to use
+-   You can login with `admin@ever.co` and password `admin` to check Admin functionality. Note: such an Admin user is not an employee, so you will not be able to track time.
+-   You can login with `ruslan@ever.co` and password `admin` to check Desktop Timer and other functionality from the "Employee" perspective (such user is an Employee).
+
+Note: Desktop App can connect to [ActivityWatch](https://activitywatch.net)[*](https://github.com/ever-co/gauzy/blob/develop/README.md#legal-notice) API to collect more statistics related to running apps and visited Urls. If you need that functionality, you can install [ActivityWatch](https://activitywatch.net)[*](https://github.com/ever-co/gauzy/blob/develop/README.md#legal-notice) and make sure it's running and you selected the "ActivityWatch" checkbox in Gauzy Desktop App. 
+
+## Setup Wizard Steps
+
+![Screen1](https://docs.gauzy.co/docs/assets/desktop/setup/screen1.png)
+
+![Screen2](https://docs.gauzy.co/docs/assets/desktop/setup/screen2.png)
+
+![Screen3](https://docs.gauzy.co/docs/assets/desktop/setup/screen3.png)
+
+![Screen4](https://docs.gauzy.co/docs/assets/desktop/setup/screen4.png)
+
+![Screen5](https://docs.gauzy.co/docs/assets/desktop/setup/screen5.png)
+
+## Legal Notice
+
+The links to third-party software are being provided as a convenience and for informational purposes only; they do not constitute an endorsement or approval of any of the products, services, or opinions of the corporation or organization or individual. Ever Co. LTD bears no responsibility for the accuracy, legality, or content of the external sites or applications or for that of subsequent links. Contact the external site or application vendor for answers to questions regarding its content.
+
+Please see the list of third-party software below:
+
+- [ActivityWatch](https://activitywatch.net)

@@ -31,7 +31,7 @@ You can check more information about our Commercial Licenses and they cost at <h
 
 ## FAQ
 
-**Q:** Can I use the same brand name or Logo, i.e. "Ever" or "Gauzy"? 
+**Q:** Can I use the same brand name or Logo, i.e. "Ever" or "Gauzy"?  
 **A:** No, we hold a registered trademark **Ever®** and we have used **Gauzy™** trademark and you can't use any of our trademarks without written permission. You need to replace our logo and brand name with your own in all apps of the platform!
 
 **Q:** Can I use Ever Platform or Gauzy Platform software for **free**?  

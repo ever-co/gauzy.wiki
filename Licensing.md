@@ -1,6 +1,6 @@
 ## Official Information
 
-**Please make sure you read our official information about the licenses [here](https://github.com/ever-co/gauzy/blob/develop/LICENSE.md)
+**Please make sure you read our official information about the licenses [here](https://github.com/ever-co/gauzy/blob/develop/LICENSE.md).
 
 _**IMPORTANT: below is not legal advice. Please consult your lawyer about licensing & usage of open-source software!**_
 

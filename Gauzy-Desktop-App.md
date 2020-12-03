@@ -2,12 +2,12 @@
 
 -   Download Gauzy Desktop App for your OS from <https://github.com/ever-co/gauzy/releases/tag/v0.1.0>
 -   Setup Gauzy Desktop App and run it
--   You can select all defaults, i.e. "Integrated" mode, "SQlite" DB, and "Default" port (that set port 5620 value for API). Click "Save" and after a couple of seconds (minutes), it will create a local SQLite DB
+-   You can select all defaults, i.e., "Integrated" mode, "SQLite" DB, and "Default" port (that set port 5620 value for API). Click "Save," and after a couple of seconds (minutes), it will create a local SQLite DB
 -   Gauzy Desktop App is ready to use
--   You can login with `admin@ever.co` and password `admin` to check Admin functionality. Note: such an Admin user is not an employee, so you will not be able to track time.
+-   You can login with `admin@ever.co` and password `admin` to check Admin functionality. Note: an Admin user is not an employee, so you can't track time with this user.
 -   You can login with `ruslan@ever.co` and password `admin` to check Desktop Timer and other functionality from the "Employee" perspective (such user is an Employee).
 
-Note: Desktop App can connect to [ActivityWatch](https://activitywatch.net)[*](https://github.com/ever-co/gauzy/blob/develop/README.md#legal-notice) API to collect more statistics related to running apps and visited Urls. If you need that functionality, you can install [ActivityWatch](https://activitywatch.net)[*](https://github.com/ever-co/gauzy/blob/develop/README.md#legal-notice) and make sure it's running and you selected the "ActivityWatch" checkbox in Gauzy Desktop App. 
+Note: Desktop App can connect to [ActivityWatch](https://activitywatch.net)[*](https://github.com/ever-co/gauzy/blob/develop/README.md#legal-notice) API to collect more statistics related to running apps and visited Urls. If you need that functionality, you can install [ActivityWatch](https://activitywatch.net)[*](https://github.com/ever-co/gauzy/blob/develop/README.md#legal-notice) and make sure it's running, and you selected the "ActivityWatch" checkbox in Gauzy Desktop App. 
 
 ## Setup Wizard Steps
 
@@ -20,6 +20,16 @@ Note: Desktop App can connect to [ActivityWatch](https://activitywatch.net)[*](h
 ![Screen4](https://docs.gauzy.co/docs/assets/desktop/setup/screen4.png)
 
 ![Screen5](https://docs.gauzy.co/docs/assets/desktop/setup/screen5.png)
+
+## Troubleshooting
+
+### Common
+
+- If you can't run Timer (e.g., it's greyed in the menus), it might be because the user you are using is not an Employee Role
+
+### Windows
+
+Check logs in `C:\Users\YOUR_USER_NAME\AppData\Roaming\gauzy\logs\main.log` file.
 
 ## Legal Notice
 

@@ -29,6 +29,8 @@ If you want to build a Desktop App manually, you need to run one of the followin
 - `yarn build:desktop:mac` for Mac
 - `yarn build:desktop:linux` for Linux
 
+After the build finished, you can find binary packages in the `dist/apps/desktop-packages` folder.
+
 ## Troubleshooting
 
 ### Common

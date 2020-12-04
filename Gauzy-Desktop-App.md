@@ -21,6 +21,14 @@ Note: Desktop App can connect to [ActivityWatch](https://activitywatch.net)[*](h
 
 ![Screen5](https://docs.gauzy.co/docs/assets/desktop/setup/screen5.png)
 
+## Building Manually
+
+If you want to build a Desktop App manually, you need to run one of the following commands from the root of mono-repo:
+
+- `yarn build:desktop:windows` for Windows
+- `yarn build:desktop:mac` for Mac
+- `yarn build:desktop:linux` for Linux
+
 ## Troubleshooting
 
 ### Common

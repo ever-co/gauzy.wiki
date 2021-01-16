@@ -40,6 +40,24 @@ To run API:
 docker run -p 127.0.0.1:3000:3000/tcp gauzy-api
 ```
 
+### Check Docker Image
+
+```
+docker run --rm -it --entrypoint=sh name-of-image
+```
+
+For example:
+
+```
+docker run --rm -it --entrypoint=sh ghcr.io/ever-co/gauzy-api
+```
+
+To just run the same image without entrypoint:
+
+```
+docker run --rm -it ghcr.io/ever-co/gauzy-api
+```
+
 ### Configuration Notes
 
 Currently, you need to setup a `.env` file containing all the necessary environment variables. You can use the existing `.env.sample`.

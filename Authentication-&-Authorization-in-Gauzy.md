@@ -110,3 +110,31 @@ GOOGLE_CLIENT_ID=XXXXXXX
 GOOGLE_CLIENT_SECRET=XXXXXXX
 GOOGLE_CALLBACK_URL=http://localhost:3000/api/auth/google/callback
 ```
+
+## Steps to configure "Facebook application"
+
+### Create the **Facebook Application**
+1. Login to your Facebook account and navigate to [https://developers.facebook.com](https://developers.facebook.com)
+2. If you not registered for Facebook developer account, then you need to register Facebook developer from [https://developers.facebook.com](https://developers.facebook.com).
+3. If you were already registered for Facebook developer account, then Click on "My Apps" >> "Create App" [click here](https://ibb.co/SVmWmvF).
+
+### Setup Create App Screen
+1. Make sure you fill all the required details from screen [click here](https://ibb.co/WyHG6W8).
+2. From the "PRODUCTS" list page click on “Set Up” button from product with name “Facebook Login” [click here](https://ibb.co/X2m12q4).
+3. In the left side menu, click on the “Facebook Login” link to expand the sub menu. Click on “Settings” from the sub menu [click here](https://ibb.co/qnqC627).
+7. Please enter "Valid OAuth Redirect URIs" and "Redirect URI to Check".
+```
+i.e. Valid OAuth Redirect URIs - http://localhost:3000
+```
+```
+i.e. Redirect URI to Check - http://localhost:3000/api/auth/facebook/callback
+```
+
+### Get App credentials
+1. Now expand the Setting menu and select Basic. Here you can find the App ID and  App Secret [click here](https://ibb.co/bbHGhJx).
+2. Copy the credentials and save into the `.env` file like below or you can check into the `.env.sample` file.
+```
+FACEBOOK_CLIENT_ID=XXXXXXX
+FACEBOOK_CLIENT_SECRET=XXXXXXX
+FACEBOOK_CALLBACK_URL=http://localhost:3000/api/auth/facebook/callback
+```

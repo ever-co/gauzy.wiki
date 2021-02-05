@@ -75,3 +75,37 @@ async deleteBulkByInterviewId( ...
 #### Important note about using roles directly for Authorization!
 Though there are RoleGuards available in both front-end & back-end it is highly recommended NOT to use them unless totally required. 
 Also, any condition like `role === RolesEnum.ADMIN` etc. should be thought through, double-checked and avoided at all costs, unless absolutely necessary, any such condition should go through a stringent review.
+
+## Steps to configure "Google Application"
+
+## Create the **Google Application**
+1. To use google OAuth, we have to create application on your google console.
+2. Go to [console devloper](https://console.developers.google.com/) and create an application from screen [Click Here](https://ibb.co/wK1w1CB).
+
+Click on "NEW PROJECT" and fill required details and then click the "Create" button.
+
+## Setup "OAuth consent screen"
+1. Click “OAuth consent screen” menu at the sidebar from screen [Click Here](https://ibb.co/NCkz03h).
+2. Select "External" option so the application can be used by any google account and then click CREATE.
+3. On the consent screen, make sure you only fill the "App Name" and "User support email" and "Developer contact information" nothing else because this is just for testing purposes. Click "SAVE AND CONTINUE" button from screen [Click Here](https://ibb.co/82xjgZp).
+
+## Get App credentials
+
+To get app credentials click on “Credentials” menu at the sidebar.
+
+1. Click "CREATE CREDENTIALS" button on top header and select "OAuth Client ID" from screen [Click Here](https://ibb.co/LhCmZ6d).
+2. Select "Web applications" option from next "Create OAuth client ID" screen then fill the "Authorized JavaScript origins" and "Authorized redirect URIs" URI [Click Here](https://ibb.co/7vJFRw2).
+3. The "Authorized JavaScript origins" refers to where our request will be coming. 
+```
+i.e. Authorized redirect URIs - http://localhost:3000
+```
+4. The "Authorized redirect URIs" refers to the particular endpoint in our app where google will return the response after authenticate a user.
+```
+i.e. Authorized redirect URIs - http://localhost:3000/api/auth/google/callback
+```
+5. Click "CREATE" button. You should get your app credentials from the screen [Click Here](https://ibb.co/YyTSY2F).
+6. Copy the credentials and save into the `.env` file like below or you can check into the `.env.sample` file.
+```
+GOOGLE_CLIENT_ID=XXXXXXX
+GOOGLE_CLIENT_SECRET=XXXXXXX
+GOOGLE_CALLBACK_URL=http://localhost:3000/api/auth/google/callback

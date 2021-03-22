@@ -8,6 +8,7 @@
 
 ## Technical Docs
 
+* [Gauzy Desktop Apps](https://github.com/ever-co/gauzy/wiki/Gauzy-Desktop-App)
 * [Platform Configuration](https://github.com/ever-co/gauzy/wiki/Gauzy-Platform-Configuration)
 * [Using Docker](https://github.com/ever-co/gauzy/wiki/Docker)
 * [How to use Nx](https://github.com/ever-co/gauzy/wiki/How-to-use-Nx)
@@ -20,6 +21,7 @@
 * [Guidelines for header selectors](https://github.com/ever-co/gauzy/wiki/Guidelines-for-Header-Selectors)
 * [Authentication & Authorization](https://github.com/ever-co/gauzy/wiki/Authentication-&-Authorization-in-Gauzy)
 * [Debugging Gauzy Backend](https://github.com/ever-co/gauzy/wiki/Debugging-Gauzy-Backend)
+* [Debugging Gauzy Desktop Apps](https://github.com/ever-co/gauzy/wiki/Debugging-Gauzy-Desktop-Apps)
 
 ## Our Services
 

@@ -2,30 +2,30 @@
 
 ## For "Gauzy" adopters
 
-* [**About Gauzy**](https://github.com/ever-co/gauzy/wiki/About-Gauzy)
-* [**Recommended Books**](https://github.com/ever-co/gauzy/wiki/%22Gauzy%22-Recommended-Books)
-* [**How to use**](https://github.com/ever-co/gauzy/wiki/How-to-use-Gauzy)
+* [**About Gauzy**](https://github.com/ever-co/ever-gauzy/wiki/About-Gauzy)
+* [**Recommended Books**](https://github.com/ever-co/ever-gauzy/wiki/%22Gauzy%22-Recommended-Books)
+* [**How to use**](https://github.com/ever-co/ever-gauzy/wiki/How-to-use-Gauzy)
 
 ## Technical Docs
 
-* [Gauzy Desktop Apps](https://github.com/ever-co/gauzy/wiki/Gauzy-Desktop-App)
-* [Platform Configuration](https://github.com/ever-co/gauzy/wiki/Gauzy-Platform-Configuration)
-* [Using Docker](https://github.com/ever-co/gauzy/wiki/Docker)
-* [How to use Nx](https://github.com/ever-co/gauzy/wiki/How-to-use-Nx)
-* [Automated Testing](https://github.com/ever-co/gauzy/wiki/Automated-Testing)
-* [How to Drop all Gauzy tables in PostgreSQL manually](https://github.com/ever-co/gauzy/wiki/Drop-all-Gauzy-tables-in-PostgreSQL-manually)
-* [Users vs Employees](https://github.com/ever-co/gauzy/wiki/Users-vs-Employees)
-* [Contacts in Gauzy](https://github.com/ever-co/gauzy/wiki/Gauzy-Contacts)
-* [Time Tracking](https://github.com/ever-co/gauzy/wiki/Time-Tracking)
-* [State Management with Akita](https://github.com/ever-co/gauzy/wiki/State-Management-with-Akita)
-* [Guidelines for header selectors](https://github.com/ever-co/gauzy/wiki/Guidelines-for-Header-Selectors)
-* [Authentication & Authorization](https://github.com/ever-co/gauzy/wiki/Authentication-&-Authorization-in-Gauzy)
-* [Debugging Gauzy Backend](https://github.com/ever-co/gauzy/wiki/Debugging-Gauzy-Backend)
-* [Debugging Gauzy Desktop Apps](https://github.com/ever-co/gauzy/wiki/Debugging-Gauzy-Desktop-Apps)
+* [Gauzy Desktop Apps](https://github.com/ever-co/ever-gauzy/wiki/Gauzy-Desktop-Apps)
+* [Platform Configuration](https://github.com/ever-co/ever-gauzy/wiki/Gauzy-Platform-Configuration)
+* [Using Docker](https://github.com/ever-co/ever-gauzy/wiki/Docker)
+* [How to use Nx](https://github.com/ever-co/ever-gauzy/wiki/How-to-use-Nx)
+* [Automated Testing](https://github.com/ever-co/ever-gauzy/wiki/Automated-Testing)
+* [How to Drop all Gauzy tables in PostgreSQL manually](https://github.com/ever-co/ever-gauzy/wiki/Drop-all-Gauzy-tables-in-PostgreSQL-manually)
+* [Users vs Employees](https://github.com/ever-co/ever-gauzy/wiki/Users-vs-Employees)
+* [Contacts in Gauzy](https://github.com/ever-co/ever-gauzy/wiki/Gauzy-Contacts)
+* [Time Tracking](https://github.com/ever-co/ever-gauzy/wiki/Time-Tracking)
+* [State Management with Akita](https://github.com/ever-co/ever-gauzy/wiki/State-Management-with-Akita)
+* [Guidelines for header selectors](https://github.com/ever-co/ever-gauzy/wiki/Guidelines-for-Header-Selectors)
+* [Authentication & Authorization](https://github.com/ever-co/ever-gauzy/wiki/Authentication-&-Authorization-in-Gauzy)
+* [Debugging Gauzy Backend](https://github.com/ever-co/ever-gauzy/wiki/Debugging-Gauzy-Backend)
+* [Debugging Gauzy Desktop Apps](https://github.com/ever-co/ever-gauzy/wiki/Debugging-Gauzy-Desktop-Apps)
 
 ## Our Services
 
-Our [Bulgarian R&D company](https://www.linkedin.com/company/ever-technologies) doing services for different customers only on per hour bases.  
+Our [Bulgarian R&D company](https://www.linkedin.com/company/ever-technologies) doing services for different customers only on per hour basis.  
 Please see our agency <https://upwork.com/ag/ever>, where you can easily invite us to work on your amazing projects.
 
 In order to better understand how we work, feel free to read the following:
@@ -35,7 +35,7 @@ In order to better understand how we work, feel free to read the following:
 
 ## Work with us on our projects
 
-We constantly looking for great engineers who can work (paid of course) on our open-source projects on acceptable rates and with great performance. 
+We constantly looking for great engineers who can work (paid of course) on our open-source projects at acceptable rates and with great performance. 
 
 You will find more information about the projects and the required skills/experience below:
 - [General information about work on our projects as a Freelancer / Contractor](https://github.com/ever-co/gauzy/wiki/Work-on-our-projects-as-a-Freelancer-(Contractor))

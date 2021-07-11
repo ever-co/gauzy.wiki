@@ -1,6 +1,6 @@
 ## Desktop App Setup
 
--   Download Gauzy Desktop App for your OS from <https://github.com/ever-co/gauzy/releases/tag/v0.1.0>
+-   Download Gauzy Desktop App for your OS from <https://github.com/ever-co/gauzy/releases>
 -   Setup Gauzy Desktop App and run it
 -   You can select all defaults, i.e., "Integrated" mode, "SQLite" DB, and "Default" port (that set port 5620 value for API). Click "Save," and after a couple of seconds (minutes), it will create a local SQLite DB
 -   Gauzy Desktop App is ready to use

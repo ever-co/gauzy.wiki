@@ -5,7 +5,7 @@
 -   You can select all defaults, i.e., "Integrated" mode, "SQLite" DB, and "Default" port (that set port 5620 value for API). Click "Save," and after a couple of seconds (minutes), it will create a local SQLite DB
 -   Gauzy Desktop App is ready to use
 -   You can login with `admin@ever.co` and password `admin` to check Admin functionality. Note: an Admin user is not an employee, so you can't track time with this user.
--   You can login with `ruslan@ever.co` and password `admin` to check Desktop Timer and other functionality from the "Employee" perspective (such user is an Employee).
+-   You can login with `employee@ever.co` and password `123456` to check Desktop Timer and other functionality from the "Employee" perspective (such user is an Employee).
 
 Note: Desktop App can connect to [ActivityWatch](https://activitywatch.net)[*](https://github.com/ever-co/gauzy/blob/develop/README.md#legal-notice) API to collect more statistics related to running apps and visited Urls. If you need that functionality, you can install [ActivityWatch](https://activitywatch.net)[*](https://github.com/ever-co/gauzy/blob/develop/README.md#legal-notice) and make sure it's running, and you selected the "ActivityWatch" checkbox in Gauzy Desktop App. 
 
@@ -39,11 +39,12 @@ After the build finished, you can find binary packages in the `dist/apps/desktop
 
 ### Windows
 
-Check logs in `C:\Users\YOUR_USER_NAME\AppData\Roaming\gauzy\logs\main.log` file.
+- check logs in `C:\Users\YOUR_USER_NAME\AppData\Roaming\gauzy-desktop\logs\main.log` file for Desktop App
+- check logs in `C:\Users\YOUR_USER_NAME\AppData\Roaming\gauzy-desktop-timer\logs\main.log` file for Desktop Timer App
 
 ## Legal Notice
 
-The links to third-party software are being provided as a convenience and for informational purposes only; they do not constitute an endorsement or approval of any of the products, services, or opinions of the corporation or organization or individual. Ever Co. LTD bears no responsibility for the accuracy, legality, or content of the external sites or applications or for that of subsequent links. Contact the external site or application vendor for answers to questions regarding its content.
+The links to third-party software are being provided as a convenience and for informational purposes only; they do not constitute an endorsement or approval of any of the products, services, or opinions of the corporation or organization, or individual. Ever Co. LTD bears no responsibility for the accuracy, legality, or content of the external sites or applications or for subsequent links. Contact the external site or application vendor for answers to questions regarding its content.
 
 Please see the list of third-party software below:
 

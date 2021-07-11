@@ -9,6 +9,7 @@
 ## Technical Docs
 
 * [Gauzy Desktop Apps](https://github.com/ever-co/ever-gauzy/wiki/Gauzy-Desktop-Apps)
+* [Gauzy Server](https://github.com/ever-co/ever-gauzy/wiki/Gauzy-Server)
 * [Platform Configuration](https://github.com/ever-co/ever-gauzy/wiki/Gauzy-Platform-Configuration)
 * [Using Docker](https://github.com/ever-co/ever-gauzy/wiki/Docker)
 * [How to use Nx](https://github.com/ever-co/ever-gauzy/wiki/How-to-use-Nx)

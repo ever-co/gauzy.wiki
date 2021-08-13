@@ -1,7 +1,8 @@
 # Gauzy Wiki
 
-## For "Gauzy" adopters
+## For Ever Gauzy adopters
 
+* [**Licensing**](https://github.com/ever-co/ever-gauzy/wiki/Licensing)
 * [**About Gauzy**](https://github.com/ever-co/ever-gauzy/wiki/About-Gauzy)
 * [**Recommended Books**](https://github.com/ever-co/ever-gauzy/wiki/%22Gauzy%22-Recommended-Books)
 * [**How to use**](https://github.com/ever-co/ever-gauzy/wiki/How-to-use-Gauzy)

@@ -1,15 +1,24 @@
 ### Images
 
 We have Docker images published into:
+
 - https://hub.docker.com/u/everco
 - https://github.com/orgs/ever-co/packages
 
-To build such images on each release (push to `master` branch), we are using relevant [Github Action](https://github.com/ever-co/gauzy/blob/develop/.github/workflows/docker.yml).
+More specifically:
+
+- <https://hub.docker.com/r/everco/gauzy-api> - Gauzy API Image. Pull it with `docker pull everco/gauzy-api`.
+
+- <https://hub.docker.com/r/everco/gauzy-webapp> - Gauzy UI Image. Pull it with `docker pull everco/gauzy-webapp`.
+
+To build such images on each release (push to our `master` branch), we are using relevant [Github Action](https://github.com/ever-co/gauzy/blob/develop/.github/workflows/docker.yml).
 
 ### Using local images
+
 Run `docker-compose up -d --build` to build the Docker images and run in detached mode(`-d`).
 
 ### Using latest images from GitHub Releases
+
 Run `docker-compose -f docker-compose.demo.yaml up -d` to use the latest image from GitHub. You may have to run `docker-compose -f docker-compose.demo.yaml pull` to update your images.
 
 ### Build & Run Containers manually
@@ -52,7 +61,7 @@ For example:
 docker run --rm -it --entrypoint=sh ghcr.io/ever-co/gauzy-api
 ```
 
-To just run the same image without entrypoint:
+To just run the same image without `entrypoint`:
 
 ```
 docker run --rm -it ghcr.io/ever-co/gauzy-api

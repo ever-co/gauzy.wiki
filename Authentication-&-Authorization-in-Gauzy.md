@@ -81,20 +81,25 @@ Also, any condition like `role === RolesEnum.ADMIN` etc. should be thought throu
 
 ### Create the **Google Application**
 1. To use google OAuth, we have to create application on your google console.
-2. Go to [console devloper](https://console.developers.google.com/) and create an application from screen [Click Here](https://ibb.co/wK1w1CB).
+2. Go to [console devloper](https://console.developers.google.com/) and create an application from screen.
+![](https://raw.githubusercontent.com/ever-co/ever-gauzy-docs/master/docs/assets/social-login/01-auth.png)
 3. Click on "NEW PROJECT" and fill required details and then click the "Create" button.
 
 ### Setup "OAuth consent screen"
-1. Click “OAuth consent screen” menu at the sidebar from screen [Click Here](https://ibb.co/NCkz03h).
+1. Click “OAuth consent screen” menu at the sidebar from screen.
+![](https://github.com/ever-co/ever-gauzy-docs/blob/master/docs/assets/social-login/02-auth.png?raw=true)
 2. Select "External" option so the application can be used by any google account and then click CREATE.
-3. On the consent screen, make sure you only fill the "App Name" and "User support email" and "Developer contact information" nothing else because this is just for testing purposes. Click "SAVE AND CONTINUE" button from screen [Click Here](https://ibb.co/82xjgZp).
+3. On the consent screen, make sure you only fill the "App Name" and "User support email" and "Developer contact information" nothing else because this is just for testing purposes. Click "SAVE AND CONTINUE" button from screen.
+![](https://github.com/ever-co/ever-gauzy-docs/blob/master/docs/assets/social-login/03-auth.png?raw=true)
 
 ### Get App credentials
 
 To get app credentials click on “Credentials” menu at the sidebar.
 
-1. Click "CREATE CREDENTIALS" button on top header and select "OAuth Client ID" from screen [Click Here](https://ibb.co/LhCmZ6d).
-2. Select "Web applications" option from next "Create OAuth client ID" screen then fill the "Authorized JavaScript origins" and "Authorized redirect URIs" URI [Click Here](https://ibb.co/7vJFRw2).
+1. Click "CREATE CREDENTIALS" button on top header and select "OAuth Client ID" from screen.
+![](https://github.com/ever-co/ever-gauzy-docs/blob/master/docs/assets/social-login/04-auth.png?raw=true)
+2. Select "Web applications" option from next "Create OAuth client ID" screen then fill the "Authorized JavaScript origins" and "Authorized redirect URIs" URI.
+![](https://github.com/ever-co/ever-gauzy-docs/blob/master/docs/assets/social-login/05-auth.png?raw=true)
 3. The "Authorized JavaScript origins" refers to where our request will be coming. 
 ```
 i.e. Authorized redirect URIs - http://localhost:3000
@@ -103,7 +108,8 @@ i.e. Authorized redirect URIs - http://localhost:3000
 ```
 i.e. Authorized redirect URIs - http://localhost:3000/api/auth/google/callback
 ```
-5. Click "CREATE" button. You should get your app credentials from the screen [Click Here](https://ibb.co/YyTSY2F).
+5. Click "CREATE" button. You should get your app credentials from the screen.
+![](https://github.com/ever-co/ever-gauzy-docs/blob/master/docs/assets/social-login/06-auth.png?raw=true)
 6. Copy the credentials and save into the `.env` file like below or you can check into the `.env.sample` file.
 ```
 GOOGLE_CLIENT_ID=XXXXXXX
@@ -116,12 +122,16 @@ GOOGLE_CALLBACK_URL=http://localhost:3000/api/auth/google/callback
 ### Create the **Facebook Application**
 1. Login to your Facebook account and navigate to [https://developers.facebook.com](https://developers.facebook.com)
 2. If you not registered for Facebook developer account, then you need to register Facebook developer from [https://developers.facebook.com](https://developers.facebook.com).
-3. If you were already registered for Facebook developer account, then Click on "My Apps" >> "Create App" [click here](https://ibb.co/SVmWmvF).
+3. If you were already registered for Facebook developer account, then Click on "My Apps" >> "Create App".
+![](https://github.com/ever-co/ever-gauzy-docs/blob/master/docs/assets/social-login/07-auth.png?raw=true)
 
 ### Setup Create App Screen
-1. Make sure you fill all the required details from screen [click here](https://ibb.co/WyHG6W8).
-2. From the "PRODUCTS" list page click on “Set Up” button from product with name “Facebook Login” [click here](https://ibb.co/X2m12q4).
-3. In the left side menu, click on the “Facebook Login” link to expand the sub menu. Click on “Settings” from the sub menu [click here](https://ibb.co/qnqC627).
+1. Make sure you fill all the required details from screen.
+![](https://github.com/ever-co/ever-gauzy-docs/blob/master/docs/assets/social-login/08-auth.png?raw=true)
+2. From the "PRODUCTS" list page click on “Set Up” button from product with name “Facebook Login”.
+![](https://github.com/ever-co/ever-gauzy-docs/blob/master/docs/assets/social-login/09-auth.png?raw=true)
+3. In the left side menu, click on the “Facebook Login” link to expand the sub menu. Click on “Settings” from the sub menu.
+![](https://github.com/ever-co/ever-gauzy-docs/blob/master/docs/assets/social-login/10-auth.png?raw=true)
 7. Please enter "Valid OAuth Redirect URIs" and "Redirect URI to Check".
 ```
 i.e. Valid OAuth Redirect URIs - http://localhost:3000
@@ -131,7 +141,8 @@ i.e. Redirect URI to Check - http://localhost:3000/api/auth/facebook/callback
 ```
 
 ### Get App credentials
-1. Now expand the Setting menu and select Basic. Here you can find the App ID and  App Secret [click here](https://ibb.co/bbHGhJx).
+1. Now expand the Setting menu and select Basic. Here you can find the App ID and  App Secret.
+![](https://github.com/ever-co/ever-gauzy-docs/blob/master/docs/assets/social-login/11-auth.png?raw=true)
 2. Copy the credentials and save into the `.env` file like below or you can check into the `.env.sample` file.
 ```
 FACEBOOK_CLIENT_ID=XXXXXXX

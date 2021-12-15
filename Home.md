@@ -21,14 +21,16 @@
 * [Time Tracking](https://github.com/ever-co/ever-gauzy/wiki/Time-Tracking)
 * [State Management with Akita](https://github.com/ever-co/ever-gauzy/wiki/State-Management-with-Akita)
 * [Guidelines for header selectors](https://github.com/ever-co/ever-gauzy/wiki/Guidelines-for-Header-Selectors)
+* [Roles & Permissions](https://github.com/ever-co/ever-gauzy/wiki/Roles-&-Permissions)
 * [Authentication & Authorization](https://github.com/ever-co/ever-gauzy/wiki/Authentication-&-Authorization-in-Gauzy)
 * [Debugging Gauzy Backend](https://github.com/ever-co/ever-gauzy/wiki/Debugging-Gauzy-Backend)
 * [Debugging Gauzy Desktop Apps](https://github.com/ever-co/ever-gauzy/wiki/Debugging-Gauzy-Desktop-Apps)
 
 ## Our Services
 
-Our [Bulgarian R&D company](https://www.linkedin.com/company/ever-technologies) doing services for different customers only on per hour basis.  
-Please see our agency <https://upwork.com/ag/ever>, where you can easily invite us to work on your amazing projects.
+Our [Bulgarian R&D company](https://ever.tech) does services for different customers (only on per hour basis).  
+Please see our agency <https://upwork.com/ag/ever>, where you can easily invite us to work on your amazing projects.  
+See also our company profile on [LinkedIn](https://www.linkedin.com/company/ever-technologies).
 
 In order to better understand how we work, feel free to read the following:
 

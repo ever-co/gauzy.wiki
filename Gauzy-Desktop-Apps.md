@@ -39,8 +39,15 @@ After the build finished, you can find binary packages in the `dist/apps/desktop
 
 ### Windows
 
-- check logs in `C:\Users\YOUR_USER_NAME\AppData\Roaming\gauzy-desktop\logs\main.log` file for Desktop App
-- check logs in `C:\Users\YOUR_USER_NAME\AppData\Roaming\gauzy-desktop-timer\logs\main.log` file for Desktop Timer App
+#### Desktop App
+
+- By default Gauzy Desktop App should be installed in the folder `C:\Users\%USERNAME%\AppData\Roaming\gauzy-desktop`
+- check logs in `C:\Users\%USERNAME%\AppData\Roaming\gauzy-desktop\logs\main.log` file for Desktop App
+
+#### Desktop Timer App
+
+- By default Gauzy Desktop Timer App should be installed in the folder `C:\Users\%USERNAME%\AppData\Roaming\gauzy-desktop-timer`
+- check logs in `C:\Users\%USERNAME%\AppData\Roaming\gauzy-desktop-timer\logs\main.log` file for Desktop Timer App
 
 ## Legal Notice
 

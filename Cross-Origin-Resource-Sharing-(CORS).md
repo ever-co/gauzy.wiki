@@ -12,3 +12,5 @@ Access to XMLHttpRequest at 'http://localhost:3000/api/feature/toggle/definition
 ## How to solve Blocked by CORS policy: No 'Access-Control-Allow-Origin' header'?
 
 1. Install extension on chrome ([Allow CORS: Access-Control-Allow-Origin](https://chrome.google.com/webstore/detail/allow-cors-access-control/lhobafahddgcelffkeicbaginigeejlf)).
+
+2. To fix this error, one of our developer launched their browser with web security disabled. He executed this command: `open -na Google\ Chrome --args --user-data-dir=/tmp/temporary-chrome-profile-dir --disable-web-security --disable-site-isolation-trials`

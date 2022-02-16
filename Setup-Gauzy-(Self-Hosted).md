@@ -1,6 +1,10 @@
+# Using pre-build Gauzy Server software
+
+Please see https://github.com/ever-co/ever-gauzy/wiki/Gauzy-Server
+
 # Setup Manually on your server
 
-It's common to setup Gauzy on some server (host, virtual-server, virtual instance in some Cloud, or even PC in your home / office) to allow one or multiple clients to connect to it (from the browser, from our desktop, or mobile apps). 
+It's common to setup Gauzy on some server (host, virtual-server, virtual instance in some Cloud, or even PC in your home/office) to allow one or multiple clients to connect to it (from the browser, from our desktop, or mobile apps). 
 
 You need to setup 2 parts of the Ever Gauzy platform on your server: Gauzy API and Gauzy UI
 
@@ -27,7 +31,3 @@ Below are some important notes in regards to a production setup.
 - Make sure you made relevant changes in the `.env` file in the root of mono-repo or you submit correct environment variables if running Gauzy UI using docker container. The most important environment variable for Gauzy UI is `API_BASE_URL` which is used in the frontend as an API endpoint URL to which the frontend sends all requests. For example, when running locally, API_BASE_URL is set to http://localhost:3000 (default API endpoint), but when UI running on a separate server (or statically hosted), you probably want to set API_BASE_URL to something like https://api.mywebsite.com (for that of course you should configure DNS, SSL Certificate, etc) or like http://IP-OF-API-SERVER:3000 (usually for testing).
 
 - if you run both Gauzy API and Gauzy UI, open UI in the browser, and see an error message such as "Gauzy Maintenance", it's most probably API_BASE_URL env variable is set incorrectly and as a result, the browser can't connect to correct API endpoint or the firewall on API server prevents your browser to connect to the API endpoint. To debug, open Chrome Web Tools (or similar) and check the Network tab to see where requests are sent for calls to the API (e.g. to endpoints like `http(s)://xxxxxx/api/yyyyyy`). In most cases you will be able to easily spot issues by looking into URL requests are sent and errors you get (404, 500, or some other). Please see also https://github.com/ever-co/ever-gauzy/issues/3274 for a bit more information.
-
-# Using pre-build Gauzy Server software
-
-Please see https://github.com/ever-co/ever-gauzy/wiki/Gauzy-Server

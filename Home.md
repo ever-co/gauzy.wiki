@@ -3,7 +3,7 @@
 ## For Ever Gauzy adopters
 
 * [**Licensing**](https://github.com/ever-co/ever-gauzy/wiki/Licensing)
-* [**Licensing for Non-Profit / Open-Source Projects**](https://github.com/ever-co/ever-gauzy/wiki/Free-license-and-hosting-for-Non-profit-and-Open-Source-projects)
+* [**Licensing & Hosting for Non-Profit / Open-Source Projects**](https://github.com/ever-co/ever-gauzy/wiki/Free-license-and-hosting-for-Non-profit-and-Open-Source-projects)
 * [**About Gauzy**](https://github.com/ever-co/ever-gauzy/wiki/About-Gauzy)
 * [**Recommended Books**](https://github.com/ever-co/ever-gauzy/wiki/%22Gauzy%22-Recommended-Books)
 * [**How to use**](https://github.com/ever-co/ever-gauzy/wiki/How-to-use-Gauzy)

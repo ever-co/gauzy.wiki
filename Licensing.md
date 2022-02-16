@@ -29,6 +29,10 @@ Our commercial licenses are required, for example, if you don't want to release 
 
 You can check more information about our Commercial Licenses and they cost at <https://gauzy.co/pricing>
 
+## Free Licenses/Hosting for Non-profits and Open-Source Projects
+
+If you run the non-profit or open-source project(s), please see [here](https://github.com/ever-co/ever-gauzy/wiki/Free-license-and-hosting-for-Non-profit-and-Open-Source-projects) for more information.
+
 ## Whitelabel
 
 Our white label licenses are very expensive, tens of thousands of $ and they still have some % of transactions and/or employees qty based fees.

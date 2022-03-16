@@ -9,7 +9,7 @@
 
     How to run script after change **Electron** files
  	— yarn prepare:desktop-timer
- 	— npx electron ./dist/apps/desktop-timer/apps/desktop-timer/src/
+ 	— npx electron ./dist/apps/desktop-timer/
 
 — After change **Angular** files are below
  	— apps/desktop-timer/* (except index.ts)
@@ -17,11 +17,11 @@
 
  	How to run script after change **Angular** files
  	— yarn ng build desktop-timer --prod --base-href ./
- 	— npx electron ./dist/apps/desktop-timer/apps/desktop-timer/src/
+        — npx electron ./dist/apps/desktop-timer/
 
 — After change **Angular** and **Electron** files
  	— yarn build:desktop-timer
- 	— npx electron ./dist/apps/desktop-timer/apps/desktop-timer/src/
+ 	— npx electron ./dist/apps/desktop-timer/
 
 ```
 

@@ -8,7 +8,7 @@
  	— libs/desktop-window/*
 
     How to run script after change **Electron** files
- 	— yarn prepare:desktop-timer
+ 	— yarn run prepare:desktop-timer
  	— npx electron ./dist/apps/desktop-timer/
 
 — After change **Angular** files are below

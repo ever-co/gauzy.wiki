@@ -7,7 +7,7 @@
 -   You can login with `admin@ever.co` and password `admin` to check Admin functionality. Note: an Admin user is not an employee, so you can't track time with this user.
 -   You can login with `employee@ever.co` and password `123456` to check Desktop Timer and other functionality from the "Employee" perspective (such user is an Employee).
 
-Note: Desktop App can connect to [ActivityWatch](https://activitywatch.net)[*](https://github.com/ever-co/gauzy/blob/develop/README.md#legal-notice) API to collect more statistics related to running apps and visited Urls. If you need that functionality, you can install [ActivityWatch](https://activitywatch.net)[*](https://github.com/ever-co/gauzy/blob/develop/README.md#legal-notice) and make sure it's running, and you selected the "ActivityWatch" checkbox in Gauzy Desktop App. 
+Note: Desktop App can connect to [ActivityWatch](https://activitywatch.net)[*](https://github.com/ever-co/gauzy/blob/develop/README.md#legal-notice) API to collect more statistics related to running apps and visit Urls. If you need that functionality, you can install [ActivityWatch](https://activitywatch.net)[*](https://github.com/ever-co/gauzy/blob/develop/README.md#legal-notice) and make sure it's running, and you selected the "ActivityWatch" checkbox in Gauzy Desktop App. 
 
 ## Setup Wizard Steps
 
@@ -36,6 +36,10 @@ After the build finished, you can find binary packages in the `dist/apps/desktop
 ### Common
 
 - If you can't run Timer (e.g., it's greyed in the menus), it might be because the user you are using is not an Employee Role
+
+### Mac OS
+
+- If you install [ActivityWatch](https://activitywatch.net)[*](https://github.com/ever-co/gauzy/blob/develop/README.md#legal-notice) on MacOS Monterey, please see https://github.com/ActivityWatch/activitywatch/issues/334#issuecomment-1052392579
 
 ### Windows
 

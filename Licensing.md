@@ -54,10 +54,10 @@ Few more examples:
 
 ## FAQ
 
-**Q:** Can I use the same brand name or Logo, i.e. "Ever" or "Gauzy"?  
-**A:** No, we hold a registered trademark **Ever®** and we have used **Gauzy™** trademark and you can't use any of our trademarks without written permission. You need to replace our logo and brand name with your own in all apps on the platform!
+**Q:** Can I use the same brand name or Logo, i.e. "Ever" or "Ever Demand" or "Gauzy"?  
+**A:** No, we hold a registered trademark **Ever®** and we have used **Ever Demand** and **Gauzy™** trademarks and you can't use any of our trademarks without written permission. You need to replace our logo and brand name with your own in all apps on the platform!
 
-**Q:** Can I use Ever Platform or Gauzy Platform software for **free**?  
+**Q:** Can I use Ever Demand Platform or Ever Gauzy Platform software for **free**?  
 **A:** Yes, as long as you can comply with AGPLv3 license requirements, you can use our software for free!
 
 **Q:** Is there any difference in code between commercial and open-source editions?  

@@ -7,7 +7,18 @@
 -   You can login with `admin@ever.co` and password `admin` to check Admin functionality. Note: an Admin user is not an employee, so you can't track time with this user.
 -   You can login with `employee@ever.co` and password `123456` to check Desktop Timer and other functionality from the "Employee" perspective (such user is an Employee).
 
-Note: Desktop App can connect to [ActivityWatch](https://activitywatch.net)[*](https://github.com/ever-co/gauzy/blob/develop/README.md#legal-notice) API to collect more statistics related to running apps and visit Urls. If you need that functionality, you can install [ActivityWatch](https://activitywatch.net)[*](https://github.com/ever-co/gauzy/blob/develop/README.md#legal-notice) and make sure it's running, and you selected the "ActivityWatch" checkbox in Gauzy Desktop App. 
+### ActivityWatch integration
+
+Desktop App can connect to [ActivityWatch](https://activitywatch.net)[*](https://github.com/ever-co/gauzy/blob/develop/README.md#legal-notice) API to collect more statistics related to running apps and visit Urls. If you need that functionality, you can install [ActivityWatch](https://activitywatch.net)[*](https://github.com/ever-co/gauzy/blob/develop/README.md#legal-notice) and make sure it's running, and you selected the "ActivityWatch" checkbox in Gauzy Desktop App. 
+
+Below is information about Gauzy build-in capabilities and ActivityWatch integration capabilities:
+
+| Features        |        ActivityWatch        | Gauzy Built-in |
+|----------|:-------------:|:------:|
+| Window Title    |        Yes        |  Yes |
+| App name        |        Yes        |  Yes |
+| Browser Opened Url     |        Yes        |  No  |
+| User Activity % |        No         |  Yes |
 
 ## Setup Wizard Steps
 

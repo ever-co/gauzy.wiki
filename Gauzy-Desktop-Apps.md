@@ -52,9 +52,10 @@ After the build finished, you can find binary packages in the `dist/apps/desktop
 
 - If you install [ActivityWatch](https://activitywatch.net)[*](https://github.com/ever-co/gauzy/blob/develop/README.md#legal-notice) on MacOS Monterey, please see https://github.com/ActivityWatch/activitywatch/issues/334#issuecomment-1052392579
 
-- if after installation, the timer does not make a screenshot, Jump to 
-* preferences --> Security & privacy,
-* If it's already check, uncheck then check, it will solve you're issue
+- if after installation, the timer does not make a screenshot,
+
+> - Jump to preferences --> Security & privacy,
+> - If it's already check, uncheck then check, it will solve you're issue
 
 <img width="1171" alt="Screen Shot 2022-08-23 at 11 14 00 AM" src="https://user-images.githubusercontent.com/45813955/203311774-996f67fc-8624-49f4-a481-3a0505c50427.png">
 

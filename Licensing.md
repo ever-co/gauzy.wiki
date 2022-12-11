@@ -35,26 +35,35 @@ If you run the non-profit or open-source project(s), please see [here](https://g
 
 ## Whitelabel
 
-Our white label licenses are very expensive, tens of thousands of $ and they still have some % of transactions and/or employees qty based fees.
+Usually, white label licenses are very expensive, tens of thousands of $ and they still have some % of transactions and/or employees qty based fees.
 
-The idea here is simple: if you want to use our platforms for your (own) business, it's relatively cheap (https://ever.co/pricing) or even free (as long as you keep with AGPLv3 license requirements). 
+The idea here is simple: if you want to use our (open-source) platforms for your (own) business, it's relatively cheap (https://ever.co/pricing) or even free (as long as you keep with AGPLv3 license requirements). 
 
 However, suppose you want to "close" our source code and charge clients (or even get some other benefits from it, e.g., give it for free but get something else in return) without providing benefits for our company or community. In that case, that is where costs go up significantly. 
 
 It's the same with almost any GPL / AGPL-based project... You can use it for yourself, but it's expensive to "resell" unless you can share your code changes in public (giving it for free with "private" code changes is still considered "resell")
 
-So to summarize: if you can go with our community editions (AGPL v3) for your Whitelabel, I would recommend using that, and you don't have to pay us any fees as long as you can comply with the AGPLv3 license. 
-Of course, you will have to provide access to such public repos to your customers too, and it's important to note that if they will want to make any changes to the code, it's again will need to be public forks, etc. 
+So to summarize: if you can go with our community editions (AGPL v3) for your Whitelabel, we recommend using that, and you don't have to pay us any fees as long as you can comply with the AGPLv3 license. Of course, you will have to provide access to such public repos to your customers too, and it's important to note that if they will want to make any changes to the code, it's again will need to be public forks, etc. 
 
 Here are a few more examples:
 
-- case #1 - your client can keep code changes public. They can fork our repos and use them according to AGPL v3. You can charge them for some customization services or consulting, etc.
+a) Case #1 - your client can keep code changes public. They can fork our repos and use them according to AGPL v3. You can charge them for some customization services or consulting, etc.
 
-- case #2 - you/your client wants to build a food delivery company and does not want to share code changes. So you/they can pay a fee of $249 (one-time) and use both Ever Demand and Ever Gauzy platforms, paying a small 1% fee and 5$ per employee per month (see https://ever.co/pricing for more info). They need the "Small Business Edition" license for such a case.
+b) Case #2 - you/your client wants to build a food delivery company and does not want to share code changes. So you/they can pay a fee of $249 (one-time discounted price for both Ever Demand and Ever Gauzy Small Business Edition license) and use both Ever Demand and Ever Gauzy platforms, paying a small 1% fee and 5$ per employee per month (see https://ever.co/pricing for more info). They need the "Small Business Edition" license for such a case.
 
-- case #3 - you want to take our software and make changes to it (e.g., change logos, add/change some more features, etc.), and you are fine to keep it under AGPL v3 public. In such a case, you don't need any license from us. Make a public fork and use our community edition (AGPL v3-based license).
+c) Case #3 - you want to take our software and make changes to it (e.g., change logos, add/change some more features, etc.), and you are fine to keep it under AGPL v3 public. In such a case, you don't need any license from us. Make a public fork and use our community edition (AGPL v3-based license).
 
-- case #4 - you want to take our software and make changes to it, but keep them private and sell it to your customers (or even provide them for free so they can keep source code private too). You have to pay lots of $ to us for a white label license, and we still will enforce some limitations and some "usage" based fees to ensure that if you sell more of it, we also get paid more.
+d) Case #4 - you want to take our software and make changes to it, but keep them private and sell it to your customers (or even provide them for free so they can keep source code private too). You have to pay lots of $ to us for a white label license, and we still will enforce some limitations and some "usage" based fees to ensure that if you sell more of it, we also get paid more. For example, see below 2 Options we provide at the moment for the Enterprise License of Ever Gauzy Platform:
+
+- Option #1 single company license with unlimited employees. It means you will have to buy a license from us for each company you onboard (the license will cost 139$ per month for each company). In that option, you don't have to worry about qty of employees in each company you onboard; only you need to pay for the number of companies.
+
+OR
+
+- Option #2 unlimited companies license (so you don't have to buy multiple licenses!) but only up to 10 employees in each company. If your customers need more than ten employees, they will have to pay 10$ per employee per month to us (of course, we can provide a reseller discount from that amount depending on volume)
+
+You can select either Option #1 OR Option #2 for the Enterprise Edition license.
+
+Note: we do not currently have a license for unlimited companies with unlimited employees (but you can imagine the cost to be very high for such a license as it essentially will have almost no restrictions)
 
 ## FAQ
 
@@ -65,7 +74,7 @@ Here are a few more examples:
 **A:** Yes, as long as you comply with AGPLv3 license requirements, you can use our software for free!
 
 **Q:** Is there any difference in code between commercial and open-source editions?  
-**A:** No, both editions currently have precisely the same source code. So essentially, you only need to pay for a license when you need it, and you don't need to think about code is different depending on your license/edition.
+**A:** No, both editions currently have the same source code. So essentially, you only need to pay for a license when you need it, and you don't need to think about code is different depending on your license/edition.
 
 **Q:** Is there support & maintenance?  
 **A:** Yes, we have software engineers who can help you; rates are 25-45$ per hour, don't hesitate to contact us at <ever@ever.tech> to get more information. However, please note that our platforms are extremely complex/technical, and it's usually best to have a full-time developer(s) who will work on customizations for the long-term/full-time for you. Simply put - if you don't have a developer(s) or can't afford to hire one full-time, we suggest looking at other platforms instead of our solutions.

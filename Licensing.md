@@ -49,7 +49,7 @@ Here are a few more examples:
 
 a) Case #1 - your client can keep code changes public. They can fork our repos and use them according to AGPL v3. You can charge them for some customization services or consulting, etc.
 
-b) Case #2 - you/your client wants to build a food delivery company and does not want to share code changes. So you/they can pay a fee of $249 (one-time discounted price for both Ever Demand and Ever Gauzy Small Business Edition license) and use both Ever Demand and Ever Gauzy platforms, paying a small 1% fee and 5$ per employee per month (see https://ever.co/pricing for more info). They need the "Small Business Edition" license for such a case.
+b) Case #2 - you/your client wants to build a food delivery company and does not want to share code changes. So you/they can pay a fee of 249 USD (one-time discounted price for both Ever Demand and Ever Gauzy Small Business Edition license) and use both Ever Demand and Ever Gauzy platforms, paying a small 1% fee and 5$ per employee per month (see https://ever.co/pricing for more info). They need the "Small Business Edition" license for such a case.
 
 c) Case #3 - you want to take our software and make changes to it (e.g., change logos, add/change some more features, etc.), and you are fine to keep it under AGPL v3 public. In such a case, you don't need any license from us. Make a public fork and use our community edition (AGPL v3-based license).
 

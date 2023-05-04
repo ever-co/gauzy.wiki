@@ -11,6 +11,8 @@
 
 Desktop App can connect to [ActivityWatch](https://activitywatch.net)[*](https://github.com/ever-co/gauzy/blob/develop/README.md#legal-notice) API to collect more statistics related to running apps and visit Urls. If you need that functionality, you can install [ActivityWatch](https://activitywatch.net)[*](https://github.com/ever-co/gauzy/blob/develop/README.md#legal-notice) and make sure it's running, and you selected the "ActivityWatch" checkbox in Gauzy Desktop App. 
 
+Note: you can also install ActivityWatch Browser Extensions (see bottom of https://activitywatch.net/downloads page). It will allow ActivityWatch to collect open tabs statistics from Firefox / Chrome browsers and Gauzy Platform will sync that data from ActivityWatch into Gauzy DB.
+
 Below is information about Gauzy build-in capabilities and ActivityWatch integration capabilities:
 
 | Features        |        ActivityWatch        | Gauzy Built-in |

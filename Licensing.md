@@ -2,9 +2,13 @@
 
 **Please make sure you read our official information about the licenses [here](https://github.com/ever-co/gauzy/blob/develop/LICENSE.md).**
 
-_**IMPORTANT: below is not legal advice. Please consult your lawyer about licensing & usage of open-source software!**_
+Ever Gauzy Platform and Ever Demand Platform are dual-licensed under GNU AGPL v3 and commercial licenses.
+
+_**IMPORTANT: below is not legal advice. Please consult your lawyer / your own attorney for legal advice about licensing & usage of open-source software! Purchasing a commercial license from Ever Co. LTD removes the GNU AGPL v3 obligations from Ever Gauzy or Ever Demand software.**_
 
 ## Our Open-Source Licenses
+
+If you distribute, host, or create derivative works of the Ever Gauzy Platform and Ever Demand Platform software over the network, the GNU AGPL v3 license requires that you also distribute the complete, corresponding source code of the combined work under the same GNU AGPL v3 license. This requirement applies whether or not you modified our platforms. Please consult the license [here](https://www.gnu.org/licenses/agpl-3.0.en.html) or review the FAQs below.
 
 One of the main requirements for using the AGPLv3 open-source software is to keep changes in the source code under the same license and make them public. For example, make a public fork on Github of our repositories and make changes there. Do not modify or remove the AGPL v3 license from your fork!
 
@@ -22,6 +26,22 @@ GPL license helps minimize the possibility that corporations can take advantage 
 A corporation needs to be clear and provide a prominent mention and link to the original project so people that are considering using their version of the software can be aware of the source. If a corporation modifies the original software, they need to open source and publish its modifications by, for instance, contributing back to the original project.
 
 So how can a corporation commercialize a FOSS project without open-sourcing its modified code? They can purchase our commercial license(s) to remove the copyleft restrictions and, in that way, support the original project.
+
+### What does it mean for me to comply with the GNU AGPL v3?
+
+When you host or distribute Ever Gauzy and Ever Demand platforms over a network, AGPL v3 applies to you. Any distribution or copying of our software modified or not has to comply with the obligations specified in the AGPL v3 license. You must include the source code, full license text, and the original copyright notice along with the object code.
+
+We recommend the [Free Software Foundation’s interpretation](https://www.gnu.org/licenses/agpl-3.0.en.html) of the GNU AGPL v3 license.
+
+### Making combined or derivative works of Ever Gauzy and Ever Demand Platforms
+
+Creating combined or derivative works of our software requires all such works to be released under the same license.
+
+If Ever Gauzy or Ever Demand source code is included in the same executable file, they are definitely combined in one program. If modules are designed to run linked together in a shared address space, that almost surely means combining them into one program.
+
+By contrast, pipes, sockets, RESTful APIs, and command-line arguments are communication mechanisms normally used between two separate programs. So when they are used for communication, the modules normally are separate programs. But if the semantics of the communication are intimate enough, exchanging complex internal data structures, that too could be a basis to consider the two parts as combined into a larger program.
+
+Merely aggregating Ever Gauzy or Ever Demand software into your distribution usually does not constitute derivative works. For more information, please refer to the [GPL FAQ.](https://www.gnu.org/licenses/gpl-faq.en.html#MereAggregation)
 
 ## Our Commercial Licenses
 

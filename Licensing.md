@@ -57,7 +57,7 @@ If you run the non-profit or open-source project(s), please see [here](https://g
 
 Usually, white label licenses are very expensive, tens of thousands of $ and they still have some % of transactions and/or employees qty based fees.
 
-The idea here is simple: if you want to use our (open-source) platforms for your (own) business, it's relatively cheap (https://ever.co/pricing) or even free (as long as you keep with AGPLv3 license requirements). 
+The idea here is simple: if you want to use our (open-source) platforms for your (own) business, it's relatively cheap (https://gauzy.co/pricing) or even free (as long as you keep with AGPLv3 license requirements). 
 
 However, suppose you want to "close" our source code and charge clients (or even get some other benefits from it, e.g., give it for free but get something else in return) without providing benefits for our company or community. In that case, that is where costs go up significantly. 
 

@@ -88,7 +88,7 @@ Note: we do not currently have a license for unlimited companies with unlimited 
 ## FAQ
 
 **Q:** Can I use the same brand name or Logo, e.g., "Ever" or "Ever Demand" or "Ever Gauzy" or "Gauzy" etc.?  
-**A:** No, we hold a registered trademark **Ever®**, and we have used **Ever Demand** and **Ever Gauzy™** trademarks, and you can't use any of our trademarks without written permission. You must replace our logo and brand name with your own in all apps on the platform!
+**A:** No, we hold a registered trademark **Ever®**, and we have used **Ever Demand™** and **Ever Gauzy™** trademarks, and you can't use any of our trademarks without written permission. You must replace our logo and brand name with your own in all apps on the platform!
 
 **Q:** Can I use Ever Demand Platform or Ever Gauzy Platform software for **free**?  
 **A:** Yes, as long as you comply with AGPLv3 license requirements, you can use our software for free!

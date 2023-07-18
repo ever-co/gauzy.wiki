@@ -61,6 +61,11 @@ After the build finished, you can find binary packages in the `dist/apps/desktop
 
 <img width="1171" alt="Screen Shot 2022-08-23 at 11 14 00 AM" src="https://user-images.githubusercontent.com/45813955/203311774-996f67fc-8624-49f4-a481-3a0505c50427.png">
 
+- if after installation, you keep seeing an "Accessibility Access" popup
+
+![image](https://github.com/ever-co/ever-gauzy/assets/118497/15d8398d-d83c-402e-814e-39a23f2d4dfd)
+![image](https://github.com/ever-co/ever-gauzy/assets/118497/fef69c6a-f992-424e-baf3-aee7d9840f21)
+
 ### Windows
 
 #### Desktop App

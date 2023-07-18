@@ -63,19 +63,19 @@ After the build finished, you can find binary packages in the `dist/apps/desktop
 
 - if after installation, you keep seeing an "Accessibility Access" popup
 
-![image](https://github.com/ever-co/ever-gauzy/assets/118497/15d8398d-d83c-402e-814e-39a23f2d4dfd)
-![image](https://github.com/ever-co/ever-gauzy/assets/118497/fef69c6a-f992-424e-baf3-aee7d9840f21)
+![image](https://github.com/ever-co/ever-gauzy/assets/118497/f7da61d0-e550-437b-bd38-db29417b1591)
+![image](https://github.com/ever-co/ever-gauzy/assets/118497/7377a4cf-6971-4a09-aac6-5ccb9ee72342)
 
 ### Windows
 
 #### Desktop App
 
-- By default Gauzy Desktop App should be installed in the folder `C:\Users\%USERNAME%\AppData\Roaming\gauzy-desktop`
+- By default, Gauzy Desktop App should be installed in the folder `C:\Users\%USERNAME%\AppData\Roaming\gauzy-desktop`
 - check logs in `C:\Users\%USERNAME%\AppData\Roaming\gauzy-desktop\logs\main.log` file for Desktop App
 
 #### Desktop Timer App
 
-- By default Gauzy Desktop Timer App should be installed in the folder `C:\Users\%USERNAME%\AppData\Roaming\gauzy-desktop-timer`
+- By default, Gauzy Desktop Timer App should be installed in the folder `C:\Users\%USERNAME%\AppData\Roaming\gauzy-desktop-timer`
 - check logs in `C:\Users\%USERNAME%\AppData\Roaming\gauzy-desktop-timer\logs\main.log` file for Desktop Timer App
 
 ## Legal Notice

@@ -66,6 +66,11 @@ After the build finished, you can find binary packages in the `dist/apps/desktop
 ![image](https://github.com/ever-co/ever-gauzy/assets/118497/f7da61d0-e550-437b-bd38-db29417b1591)
 ![image](https://github.com/ever-co/ever-gauzy/assets/118497/7377a4cf-6971-4a09-aac6-5ccb9ee72342)
 
+- Completely close Gauzy Desktop Timer,
+- Remove Gauzy Desktop Timer from accessibility by clicking (-) then.
+- Add Gauzy Desktop Timer again to accessibility by clicking (+).
+- Launch Gauzy Desktop Timer and start.
+
 ### Windows
 
 #### Desktop App

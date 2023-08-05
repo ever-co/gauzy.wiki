@@ -2,6 +2,29 @@
 
 Please see https://github.com/ever-co/ever-gauzy/wiki/Gauzy-Server
 
+# Setup in DigitalOcean
+
+TODO
+
+# Setup in CoreWeave
+
+1. Register or Login in https://coreweave.com 
+Note: at this stage, registration requires manual approval and additional approval for k8s usage!
+
+2. SSL Certificates
+
+- Create SSL Certificates for the domain you would like to use. We recommend using Cloudflare.com and creating an "Origin Server Certificate".
+- Save the public key into `pub.txt` and the private key into `key.txt` and run the bellow commands to convert both into Base64 (Bash):
+
+```
+cat pub.txt | base64 -w0 > pub.64.txt
+cat key.txt | base64 -w0 > key.64.txt
+```
+
+- Copy content from `pub.64.txt` into `INGRESS_API_CERT` and `INGRESS_WEBAPP_CERT` secrets or env vars (assuming you run both API and Web UI on the sub-domains of the same domain)
+
+- Copy content from `key.64.txt` into `INGRESS_API_CERT_KEY` and `INGRESS_WEBAPP_CERT_KEY` Secrets or env vars
+
 # Setup Manually on your server
 
 It's common to setup Gauzy on some server (host, virtual-server, virtual instance in some Cloud, or even PC in your home/office) to allow one or multiple clients to connect to it (from the browser, from our desktop, or mobile apps). 

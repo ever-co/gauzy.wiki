@@ -6,9 +6,9 @@ Please see https://github.com/ever-co/ever-gauzy/wiki/Gauzy-Server
 
 1) Fork Gauzy Platform repo (private or public)
 
-2) Run PostgreSQL DB in DigitalOcean (DO) and create an empty DB. Take connection parameters and add them to your GitHub Secrets into corresponding env vars. We recommend running the latest PostgreSQL (15.x) and also using connection pooling enabled for production workloads. Make sure you create a PostgreSQL cluster in the SAME region as your Kubernetes cluster. 
+2) Run PostgreSQL DB in DigitalOcean (DO) and create an empty DB. Take connection parameters and add them to your GitHub Secrets into corresponding env vars. We recommend running the latest PostgreSQL (15.x) and also using connection pooling enabled for production workloads. Make sure you create a PostgreSQL cluster in the SAME region as your Kubernetes cluster.
 
-You need to create a special env var `DB_CA_CERT` for DO DB CA Certificate, use the Bash command below (assuming you saved the file in `ca-certificate.crt` file):
+You need to create a special env var `DB_CA_CERT` for DO DB CA Certificate, use the Bash command below to get a value for it (assuming you saved the CA Cert file in `ca-certificate.crt` file):
 
 ```bash
 base64 ca-certificate.crt

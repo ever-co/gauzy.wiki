@@ -25,6 +25,16 @@ base64 ca-certificate.crt
 
 3) Create Kubernetes cluster (k8s) in DO (latest version). We recommend running at least 2 node clusters, each node with 8Gb RAM or more. Make sure it runs in the same region as your DB and make sure you allow connection to DB from that cluster (it's a setting of PostgreSQL DB in DO). Write down the name of the cluster you created, you will need to update it in our codebase.
 
+You need to define the env var that stores the DO access token: `DIGITALOCEAN_ACCESS_TOKEN` as it's used in the installation / configuration of `doctl` CLI:
+
+```
+- name: Install doctl
+              uses: digitalocean/action-doctl@v2
+              with:
+                  token: ${{ secrets.DIGITALOCEAN_ACCESS_TOKEN }}
+```
+(see for example `deploy-do-demo.yml` file in the `.github/workflows` folder)
+
 4) Add an SSL Certificate for your domain to "Networking" in DO. We recommend using Cloudflare to generate such a server certificate (free of charge)
 
 5) Check GitHub actions that deploy docker containers to the k8s cluster in DigitalOcean (DO), e.g. https://github.com/ever-co/ever-gauzy/blob/develop/.github/workflows/deploy-do-prod.yml and note all names of env vars that needs to be created as GitHub Secrets (e.g. DB_USER, DB_PASSWORD, and so on). 
@@ -40,7 +50,13 @@ We estimate it should take from a few hours to about 8 hours of work for a senio
 1. Register or Login in https://coreweave.com 
 Note: At this stage, registration requires manual approval and additional approval for k8s usage!
 
-2. SSL Certificates
+2. Define `CW_KUBECONFIG` env var (e.g. set it as GitHub Secret, if you are using GitHub Actions) with the value equal to base64 encoded k8s cluster config file:
+
+```
+base64 -w0 do-kubeconfig
+```
+
+3. SSL Certificates
 
 - Create SSL Certificates for the domain you would like to use. We recommend using Cloudflare.com and creating an "Origin Server Certificate".
 - Save the public key into `pub.txt` and the private key into `key.txt` and run the bellow commands to convert both into Base64 (Bash):

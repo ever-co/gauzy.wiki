@@ -53,7 +53,7 @@ Note: At this stage, registration requires manual approval and additional approv
 2. Define `CW_KUBECONFIG` env var (e.g. set it as GitHub Secret, if you are using GitHub Actions) with the value equal to base64 encoded k8s cluster config file:
 
 ```
-base64 -w0 do-kubeconfig
+base64 -w0 cw-kubeconfig
 ```
 
 3. SSL Certificates
@@ -69,6 +69,18 @@ cat key.txt | base64 -w0 > key.64.txt
 - Copy content from `pub.64.txt` into `INGRESS_API_CERT` and `INGRESS_WEBAPP_CERT` secrets or env vars (assuming you run both API and Web UI on the sub-domains of the same domain)
 
 - Copy content from `key.64.txt` into `INGRESS_API_CERT_KEY` and `INGRESS_WEBAPP_CERT_KEY` Secrets or env vars
+
+# Setup in CIVO Cloud
+
+1. Register in https://www.civo.com
+2. Create k3s cluster and download `kubeconfig` file
+3. Encode base64 content of kubeconfig using below:
+
+```
+base64 -w0 civo-kubeconfig > k8s.txt
+```
+
+4. Define `CIVO_KUBECONFIG` env var (e.g. set it as GitHub Secret, if you are using GitHub Actions) with the value equal to base64 encoded k8s cluster config file (see above)
 
 # Setup Manually on your server
 

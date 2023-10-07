@@ -10,6 +10,7 @@
 
 ## Technical Docs
 
+* [Gauzy Client-Server Setup](https://github.com/ever-co/ever-gauzy/wiki/Setup-Gauzy-for-Client-Server)
 * [Gauzy Self-Hosted Setup](https://github.com/ever-co/ever-gauzy/wiki/Setup-Gauzy-(Self-Hosted))
 * [Gauzy Server](https://github.com/ever-co/ever-gauzy/wiki/Gauzy-Server)
 * [Gauzy Desktop Apps](https://github.com/ever-co/ever-gauzy/wiki/Gauzy-Desktop-Apps)

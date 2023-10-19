@@ -1,5 +1,10 @@
 # Gauzy Wiki
 
+## Video Introductions
+
+* https://www.loom.com/share/ff9a9b1fa3a849cca5cf68a6d502443b - Introduction for Developers (covers Ever Gauzy & Ever Demand Platforms, ~30 min)
+* https://capture.dropbox.com/ixGHSEATmInonrR3 - Introduction for DevOps, Deployments, and Self-hosted (~25 min)
+
 ## For Ever Gauzy adopters
 
 * [**Licensing**](https://github.com/ever-co/ever-gauzy/wiki/Licensing)

@@ -5,13 +5,15 @@
 * https://www.loom.com/share/ff9a9b1fa3a849cca5cf68a6d502443b - Introduction for Developers (covers Ever Gauzy & Ever Demand Platforms, ~30 min)
 * https://capture.dropbox.com/ixGHSEATmInonrR3 - Introduction for DevOps, Deployments, and Self-hosted (~25 min)
 
-## For Ever Gauzy adopters
+## About
+
+* [**About Gauzy**](https://github.com/ever-co/ever-gauzy/wiki/About-Gauzy)
+* [**Recommended Books**](https://github.com/ever-co/ever-gauzy/wiki/%22Gauzy%22-Recommended-Books)
+
+## Licensing
 
 * [**Licensing**](https://github.com/ever-co/ever-gauzy/wiki/Licensing)
 * [**Licensing & Hosting for Non-Profit / Open-Source Projects**](https://github.com/ever-co/ever-gauzy/wiki/Free-license-and-hosting-for-Non-profit-and-Open-Source-projects)
-* [**About Gauzy**](https://github.com/ever-co/ever-gauzy/wiki/About-Gauzy)
-* [**Recommended Books**](https://github.com/ever-co/ever-gauzy/wiki/%22Gauzy%22-Recommended-Books)
-* [**How to use**](https://github.com/ever-co/ever-gauzy/wiki/How-to-use-Gauzy)
 
 ## Technical Docs
 
@@ -34,6 +36,7 @@
 * [Authentication & Authorization](https://github.com/ever-co/ever-gauzy/wiki/Authentication-&-Authorization-in-Gauzy)
 * [Debugging Gauzy Backend](https://github.com/ever-co/ever-gauzy/wiki/Debugging-Gauzy-Backend)
 * [Debugging Gauzy Desktop Apps](https://github.com/ever-co/ever-gauzy/wiki/Debugging-Gauzy-Desktop-Apps)
+* [**Bonuses**](https://github.com/ever-co/ever-gauzy/wiki/Bonuses)
 
 ## Our Services
 

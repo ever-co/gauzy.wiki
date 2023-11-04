@@ -15,6 +15,7 @@
 
 ## Technical Docs
 
+* [Design Principles](https://github.com/ever-co/ever-gauzy/wiki/Design-Principles)
 * [Gauzy Client-Server Setup](https://github.com/ever-co/ever-gauzy/wiki/Setup-Gauzy-for-Client-Server)
 * [Gauzy Self-Hosted Setup](https://github.com/ever-co/ever-gauzy/wiki/Setup-Gauzy-(Self-Hosted))
 * [Gauzy Server](https://github.com/ever-co/ever-gauzy/wiki/Gauzy-Server)

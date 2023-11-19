@@ -141,8 +141,12 @@ i.e. Redirect URI to Check - http://localhost:3000/api/auth/facebook/callback
 ```
 
 ### Get App credentials
-1. Now expand the Setting menu and select Basic. Here you can find the App ID and  App Secret.
+
+1. Now expand the "App settings" menu and select Basic. Here you can find the App ID and  App Secret.
 ![](https://github.com/ever-co/ever-gauzy-docs/blob/master/docs/assets/social-login/11-auth.png?raw=true)
+
+2. There is also a "Client token" in the "Security" block in the "App settings" -> "Advanced" menu
+
 2. Copy the credentials and save into the `.env` file like below or you can check into the `.env.sample` file.
 ```
 FACEBOOK_CLIENT_ID=XXXXXXX

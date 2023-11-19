@@ -120,19 +120,42 @@ GOOGLE_CALLBACK_URL=http://localhost:3000/api/auth/google/callback
 ## Steps to configure "Facebook application"
 
 ### Create the **Facebook Application**
+
 1. Login to your Facebook account and navigate to [https://developers.facebook.com](https://developers.facebook.com)
+
 2. If you not registered for Facebook developer account, then you need to register Facebook developer from [https://developers.facebook.com](https://developers.facebook.com).
+
 3. If you were already registered for Facebook developer account, then Click on "My Apps" >> "Create App".
 ![](https://github.com/ever-co/ever-gauzy-docs/blob/master/docs/assets/social-login/07-auth.png?raw=true)
 
 ### Setup Create App Screen
+
 1. Make sure you fill all the required details from screen.
 ![](https://github.com/ever-co/ever-gauzy-docs/blob/master/docs/assets/social-login/08-auth.png?raw=true)
+
 2. From the "PRODUCTS" list page click on “Set Up” button from product with name “Facebook Login”.
 ![](https://github.com/ever-co/ever-gauzy-docs/blob/master/docs/assets/social-login/09-auth.png?raw=true)
+
 3. In the left side menu, click on the “Facebook Login” link to expand the sub menu. Click on “Settings” from the sub menu.
 ![](https://github.com/ever-co/ever-gauzy-docs/blob/master/docs/assets/social-login/10-auth.png?raw=true)
-7. Please enter "Valid OAuth Redirect URIs" and "Redirect URI to Check".
+
+4. Please enter "Valid OAuth Redirect URIs" and "Redirect URI to Check".
+
+5. How to get to more settings:
+
+a) Click "Use cases" in the sidebar menu and next click button "Customize" next to "Authentication and account creation"
+
+![image](https://github.com/ever-co/ever-gauzy/assets/118497/7e9a0b97-081c-4322-a094-9202321e9385)
+
+b) On the next page click the "Go to Settings" button
+
+![image](https://github.com/ever-co/ever-gauzy/assets/118497/06a782e7-21c0-4611-8c3c-f0101822d5d6)
+
+so you will see a page like below:
+
+![image](https://github.com/ever-co/ever-gauzy/assets/118497/5167d85b-0fe2-471a-955d-cf97d4ff4356)
+
+
 ```
 i.e. Valid OAuth Redirect URIs - http://localhost:3000
 ```

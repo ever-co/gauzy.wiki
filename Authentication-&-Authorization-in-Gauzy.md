@@ -177,9 +177,9 @@ FACEBOOK_CLIENT_SECRET=XXXXXXX
 FACEBOOK_CALLBACK_URL=http://localhost:3000/api/auth/facebook/callback
 ```
 
-## Steps to configure "GitHub OAuth Application"
+## Steps to configure **GitHub OAuth Application**
 
-### Create the **GitHub OAuth Application**
+### Create the [GitHub OAuth Application](https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/creating-an-oauth-app)
 > Note: You can create and register an OAuth app under your personal account or under any organization you have administrative access to. A user or organization can own up to 100 OAuth apps.
 
 1. In the upper-right corner of any page, click your profile photo, then click Settings.

@@ -176,3 +176,55 @@ FACEBOOK_CLIENT_ID=XXXXXXX
 FACEBOOK_CLIENT_SECRET=XXXXXXX
 FACEBOOK_CALLBACK_URL=http://localhost:3000/api/auth/facebook/callback
 ```
+
+## Steps to configure "GitHub OAuth Application"
+
+### Create the **GitHub OAuth Application**
+> Note: You can create and register an OAuth app under your personal account or under any organization you have administrative access to. A user or organization can own up to 100 OAuth apps.
+
+1. In the upper-right corner of any page, click your profile photo, then click Settings.
+
+> ![image](https://github.com/ever-co/ever-gauzy/assets/41804588/ab885f09-eb90-4014-97a7-1cf16df5ac9d)
+
+2. In the left sidebar, click [Developer settings](https://github.com/settings/developers).
+
+ > ![image](https://github.com/ever-co/ever-gauzy/assets/41804588/6589dfe6-ed29-49ef-9bfc-e75bbf4884b9)
+
+3. In the left sidebar, click OAuth apps.
+
+> ![image](https://github.com/ever-co/ever-gauzy/assets/41804588/8538830c-dd21-433f-bdc7-d44cc4fbbdc8)
+
+4. Click New OAuth App.
+
+> Note: If you haven't created an app before, this button will say, Register a new application.
+
+5. Register a New OAuth Application.
+
+> ![image](https://github.com/ever-co/ever-gauzy/assets/41804588/c2527918-ca55-4f4d-912e-b4ce79f8c96a)
+ 
+**Warning:** Only use information in your OAuth app that you consider public. Avoid using sensitive data, such as internal URLs, when creating an OAuth app.
+
+6. In "Authorization callback URL", type the callback URL of your app.
+
+> ![image](https://github.com/ever-co/ever-gauzy/assets/41804588/48be9896-eda2-421b-8514-145ec6e180aa)
+
+**Note**: OAuth apps cannot have multiple callback URLs, unlike GitHub Apps.
+
+7. Get App Credentials (Copy the "Client ID" and "Client Secret" from the registered OAuth application).
+8. Save the credentials in the .env file.
+
+```
+GAUZY_GITHUB_OAUTH_CLIENT_ID=XXXXXXX
+GAUZY_GITHUB_OAUTH_CLIENT_SECRET=XXXXXXX
+GAUZY_GITHUB_OAUTH_CALLBACK_URL=http://localhost:3000/api/auth/github/callback
+```
+
+
+
+
+
+
+
+
+
+

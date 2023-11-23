@@ -279,12 +279,12 @@ GAUZY_GITHUB_OAUTH_CALLBACK_URL=http://localhost:3000/api/auth/github/callback
 > 1. Create a .env file in the root of your project.
 > 2. Add the following lines to the .env file:
 
-> ```
-> # Twitter OAuth Configuration
-> TWITTER_CLIENT_ID=YOUR_API_KEY
-> TWITTER_CLIENT_SECRET=YOUR_API_SECRET_KEY
-> TWITTER_CALLBACK_URL=http://localhost:3000/api/auth/twitter/callback
-> ```
+```
+# Twitter OAuth Configuration
+TWITTER_CLIENT_ID=YOUR_API_KEY
+TWITTER_CLIENT_SECRET=YOUR_API_SECRET_KEY
+TWITTER_CALLBACK_URL=http://localhost:3000/api/auth/twitter/callback
+```
 
 
 

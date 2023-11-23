@@ -254,7 +254,13 @@ GAUZY_GITHUB_OAUTH_CALLBACK_URL=http://localhost:3000/api/auth/github/callback
 ### Step 4: Configure App Settings
 
 > 1. Go to the "Settings" tab for your app.
+
+![image](https://github.com/ever-co/ever-gauzy/assets/41804588/f73509b2-71ad-45e3-8914-0a0e3e40a8e0)
+
 > 2. Under "App permissions," choose the appropriate level of access.
+
+![image](https://github.com/ever-co/ever-gauzy/assets/41804588/f31c3e48-b982-4add-afb9-8de9fef51a05)
+
 > 3. Save your changes.
 
 ### Step 5: Enable 3-legged OAuth
@@ -265,6 +271,8 @@ GAUZY_GITHUB_OAUTH_CALLBACK_URL=http://localhost:3000/api/auth/github/callback
 ### Step 6: Callback URL
 
 > 1. Under "App details," specify your callback URL (e.g., http://localhost:3000/api/auth/twitter/callback).
+
+![image](https://github.com/ever-co/ever-gauzy/assets/41804588/3fe19567-b941-4167-a36b-5501c85655bb)
 
 ### Step 7: Update .env File
 

@@ -247,7 +247,7 @@ GAUZY_GITHUB_OAUTH_CALLBACK_URL=http://localhost:3000/api/auth/github/callback
 
 ![image](https://github.com/ever-co/ever-gauzy/assets/41804588/931a9981-67b9-4a2e-a65b-e962d5ac31cc)
 
-> 2. Copy the API key and secret under the "Consumer API keys" section.
+> 2. Copy the API key and secret under the "OAuth 2.0 Client ID and Client Secret" section.
 
 ![image](https://github.com/ever-co/ever-gauzy/assets/41804588/27dde3c4-9fee-4bd0-82de-c6eecefe6db6)
 

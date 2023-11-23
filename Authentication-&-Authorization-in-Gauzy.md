@@ -77,7 +77,7 @@ Though there are RoleGuards available in both front-end & back-end it is highly 
 Also, any condition like `role === RolesEnum.ADMIN` etc. should be thought through, double-checked and avoided at all costs, unless absolutely necessary, any such condition should go through a stringent review.
 
 
-## Steps to configure "Google Application"
+# Steps to configure "Google Application"
 
 ### Create the **Google Application**
 1. To use google OAuth, we have to create application on your google console.
@@ -117,7 +117,7 @@ GOOGLE_CLIENT_SECRET=XXXXXXX
 GOOGLE_CALLBACK_URL=http://localhost:3000/api/auth/google/callback
 ```
 
-## Steps to configure "Facebook application"
+# Steps to configure "Facebook Application"
 
 ### Create the **Facebook Application**
 
@@ -177,7 +177,7 @@ FACEBOOK_CLIENT_SECRET=XXXXXXX
 FACEBOOK_CALLBACK_URL=http://localhost:3000/api/auth/facebook/callback
 ```
 
-## Steps to configure "GitHub OAuth Application"
+# Steps to configure "GitHub Application"
 
 ### Create the [GitHub OAuth Application](https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/creating-an-oauth-app)
 > Note: You can create and register an OAuth app under your personal account or under any organization you have administrative access to. A user or organization can own up to 100 OAuth apps.
@@ -219,8 +219,9 @@ GAUZY_GITHUB_OAUTH_CLIENT_SECRET=XXXXXXX
 GAUZY_GITHUB_OAUTH_CALLBACK_URL=http://localhost:3000/api/auth/github/callback
 ```
 
+# Steps to configure "Twiiter Application"
 
-
+Step 1: Create a Twitter Developer Account
 
 
 

@@ -221,10 +221,50 @@ GAUZY_GITHUB_OAUTH_CALLBACK_URL=http://localhost:3000/api/auth/github/callback
 
 # Steps to configure "Twiiter Application"
 
-Step 1: Create a Twitter Developer Account
+### Step 1: Create a Twitter Developer Account
 
+> 1. Go to the Twitter Developer platform at https://developer.twitter.com/.
+> 2. Sign in with your Twitter account or create a new account if you don't have one.
 
+### Step 2: Create a Twitter App
 
+> 1. Navigate to the Twitter Developer Console.
+> 2. Click on the "Projects & Apps" tab.
+> 3. Click the "Create App" button.
+> 4. Fill in the required information (name, description, developer agreement) and click "Create."
+
+### Step 3: Generate API Keys and Access Tokens.
+
+> 1. In your app, go to the "Keys and Tokens" tab.
+> 2. Copy the API key and secret under the "Consumer API keys" section.
+> 3. Scroll down to the "Access token & access token secret" section and click "Create" to generate your access token and access token secret.
+
+### Step 4: Configure App Settings
+
+> 1. Go to the "Settings" tab for your app.
+> 2. Under "App permissions," choose the appropriate level of access.
+> 3. Save your changes.
+
+### Step 5: Enable 3-legged OAuth
+
+> 1. In the "Settings" tab, go to the "Authentication settings" section.
+> 2. Enable the "3-legged OAuth" option.
+
+### Step 6: Callback URL
+
+> 1. Under "App details," specify your callback URL (e.g., http://localhost:3000/api/auth/twitter/callback).
+
+### Step 7: Update .env File
+
+> 1. Create a .env file in the root of your project.
+> 2. Add the following lines to the .env file:
+
+> ```
+> # Twitter OAuth Configuration
+> TWITTER_CLIENT_ID=YOUR_API_KEY
+> TWITTER_CLIENT_SECRET=YOUR_API_SECRET_KEY
+> TWITTER_CALLBACK_URL=http://localhost:3000/api/auth/twitter/callback
+> ```
 
 
 

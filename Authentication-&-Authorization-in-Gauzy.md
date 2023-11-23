@@ -292,39 +292,51 @@ TWITTER_CALLBACK_URL=http://localhost:3000/api/auth/twitter/callback
 
 ### Step 1: Create a LinkedIn Developer Account
 
-1. Go to the LinkedIn Developer platform at https://www.linkedin.com/developers/.
-2. Sign in with your LinkedIn account or create a new account if you don't have one.
+> 1. Go to the LinkedIn Developer platform at https://www.linkedin.com/developers/.
+> 2. Sign in with your LinkedIn account or create a new account if you don't have one.
 
 ### Step 2: Create a New App
 
-1. Once logged in, click on the "My Apps" tab.
-2. Click the "Create App" button.
-3. Fill in the required information for your app (app name, description, and company).
-4. Accept the LinkedIn Developer Program Agreement and click "Create App."
+> 1. Once logged in, click on the "My Apps" tab.
+
+![image](https://github.com/ever-co/ever-gauzy/assets/41804588/ae21ed00-9db9-4a5e-ba87-475f60698bda)
+
+> 2. Click the "Create App" button.
+
+![image](https://github.com/ever-co/ever-gauzy/assets/41804588/6181224a-b343-403e-8ab2-2f848c66f234)
+
+> 3. Fill in the required information for your app (app name, description, and company).
+> 4. Accept the LinkedIn Developer Program Agreement and click "Create App."
+
+![image](https://github.com/ever-co/ever-gauzy/assets/41804588/1684f931-3d32-4931-9797-3ed9a85f3fd1)
 
 ### Step 3: Obtain OAuth Credentials
 
-1. In the app dashboard, go to the "Auth" section.
-2. Under "Authentication Keys," note the Client ID and Client Secret. These are your OAuth credentials.
+> 1. In the app dashboard, go to the "Auth" section.
+> 2. Under "Authentication Keys," note the Client ID and Client Secret. These are your OAuth credentials.
+
+![image](https://github.com/ever-co/ever-gauzy/assets/41804588/dc929d9f-7db7-4410-bb7d-bc5f1f82dbc8)
 
 ### Step 4: Add Redirect URLs
 
-1. Under the "Auth" section, find the "Redirect URLs" field.
-2. Add the callback URL where LinkedIn will redirect users after they grant access. Example: http://localhost:3000/api/auth/linkedin/callback.
+> 1. Under the "Auth" section, find the "Redirect URLs" field.
+> 2. Add the callback URL where LinkedIn will redirect users after they grant access. Example: http://localhost:3000/api/auth/linkedin/callback.
+
+![image](https://github.com/ever-co/ever-gauzy/assets/41804588/e06c76f4-6236-4366-bee1-ce3ec8bac412)
 
 ### Step 5: Set Permissions
 
-1. Under the "Auth" section, find the "OAuth 2.0 scopes" field.
-2. Choose the necessary permissions your app requires, such as "r_liteprofile" for basic profile information.
+> 1. Under the "Auth" section, find the "OAuth 2.0 scopes" field.
+> 2. Choose the necessary permissions your app requires, such as "r_liteprofile" for basic profile information.
 
 ### Step 6: Save Changes
 
-1. Scroll to the bottom of the page and click the "Update" button to save your changes.
+> 1. Scroll to the bottom of the page and click the "Update" button to save your changes.
 
 ### Step 7: Create/Edit a .env File
 
-1. In the root directory of your project, create a file named .env.
-2. Add the following lines to the .env file:
+> 1. In the root directory of your project, create a file named .env.
+> 2. Add the following lines to the .env file:
 
 ```
 # LinkedIn OAuth Configuration

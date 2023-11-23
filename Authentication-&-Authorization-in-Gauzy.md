@@ -77,6 +77,8 @@ Though there are RoleGuards available in both front-end & back-end it is highly 
 Also, any condition like `role === RolesEnum.ADMIN` etc. should be thought through, double-checked and avoided at all costs, unless absolutely necessary, any such condition should go through a stringent review.
 
 
+***
+
 # Steps to configure "Google Application"
 
 ### Create the **Google Application**
@@ -116,6 +118,8 @@ GOOGLE_CLIENT_ID=XXXXXXX
 GOOGLE_CLIENT_SECRET=XXXXXXX
 GOOGLE_CALLBACK_URL=http://localhost:3000/api/auth/google/callback
 ```
+
+***
 
 # Steps to configure "Facebook Application"
 
@@ -177,6 +181,8 @@ FACEBOOK_CLIENT_SECRET=XXXXXXX
 FACEBOOK_CALLBACK_URL=http://localhost:3000/api/auth/facebook/callback
 ```
 
+***
+
 # Steps to configure "GitHub Application"
 
 ### Create the [GitHub OAuth Application](https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/creating-an-oauth-app)
@@ -218,6 +224,8 @@ GAUZY_GITHUB_OAUTH_CLIENT_ID=XXXXXXX
 GAUZY_GITHUB_OAUTH_CLIENT_SECRET=XXXXXXX
 GAUZY_GITHUB_OAUTH_CALLBACK_URL=http://localhost:3000/api/auth/github/callback
 ```
+
+***
 
 # Steps to configure [Twiiter Application](https://developer.twitter.com/en/docs/authentication/overview)
 
@@ -344,5 +352,3 @@ LINKEDIN_CLIENT_ID=YOUR_CLIENT_ID
 LINKEDIN_CLIENT_SECRET=YOUR_CLIENT_SECRET
 LINKEDIN_CALLBACK_URL=http://localhost:3000/api/auth/linkedin/callback
 ```
-
-

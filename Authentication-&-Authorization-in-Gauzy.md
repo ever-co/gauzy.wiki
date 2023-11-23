@@ -219,25 +219,37 @@ GAUZY_GITHUB_OAUTH_CLIENT_SECRET=XXXXXXX
 GAUZY_GITHUB_OAUTH_CALLBACK_URL=http://localhost:3000/api/auth/github/callback
 ```
 
-# Steps to configure "Twiiter Application"
+# Steps to configure [Twiiter Application](https://developer.twitter.com/en/docs/authentication/overview)
 
 ### Step 1: Create a Twitter Developer Account
 
 > 1. Go to the Twitter Developer platform at https://developer.twitter.com/.
 > 2. Sign in with your Twitter account or create a new account if you don't have one.
 
+![image](https://github.com/ever-co/ever-gauzy/assets/41804588/e3fd2b70-2d58-4ea6-800d-50a673a0c86b)
+
 ### Step 2: Create a Twitter App
 
 > 1. Navigate to the Twitter Developer Console.
 > 2. Click on the "Projects & Apps" tab.
+
+![image](https://github.com/ever-co/ever-gauzy/assets/41804588/0d8026d1-7348-40e8-93ed-3ae98f811c6f)
+
 > 3. Click the "Create App" button.
+
+![image](https://github.com/ever-co/ever-gauzy/assets/41804588/45af8fd6-4beb-4185-ab9d-6be6a0a65c4e)
+
 > 4. Fill in the required information (name, description, developer agreement) and click "Create."
 
 ### Step 3: Generate API Keys and Access Tokens.
 
 > 1. In your app, go to the "Keys and Tokens" tab.
+
+![image](https://github.com/ever-co/ever-gauzy/assets/41804588/931a9981-67b9-4a2e-a65b-e962d5ac31cc)
+
 > 2. Copy the API key and secret under the "Consumer API keys" section.
-> 3. Scroll down to the "Access token & access token secret" section and click "Create" to generate your access token and access token secret.
+
+![image](https://github.com/ever-co/ever-gauzy/assets/41804588/27dde3c4-9fee-4bd0-82de-c6eecefe6db6)
 
 ### Step 4: Configure App Settings
 

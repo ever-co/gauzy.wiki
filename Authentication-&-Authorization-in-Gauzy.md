@@ -352,3 +352,61 @@ LINKEDIN_CLIENT_ID=YOUR_CLIENT_ID
 LINKEDIN_CLIENT_SECRET=YOUR_CLIENT_SECRET
 LINKEDIN_CALLBACK_URL=http://localhost:3000/api/auth/linkedin/callback
 ```
+
+***
+
+# Steps to configure [Microsoft Application](https://learn.microsoft.com/en-us/azure/active-directory-b2c/identity-provider-microsoft-account?pivots=b2c-user-flow#create-a-microsoft-account-application)
+
+### Step 1: Register a Microsoft Application (Create a Microsoft Online app for social login)
+
+1. Go to the Azure portal at (https://portal.azure.com).
+2. Sign in with your Microsoft account or create a new account if needed.
+3. From the portal home page, click the navigation menu, click All Services:
+4. On the All services page, in the navigation pane, click Identity, and then, in the primary pane, click App registrations:
+
+### Step 2: Create a New App Registration
+
+1. In the Azure portal, navigate to "Azure Active Directory" > "App registrations."
+2. On the App registrations page, click New Registration:
+3. Fill in the required information, including the application name and supported account types.
+4. In the Supported account types section, select Accounts in any organizational directory (Any Azure AD directory – Multi-Tenant and personal Microsoft accounts (e.g., Skype, Xbox):
+5. Set the redirect URI(s) where Microsoft will redirect users after they grant access. Typically, it's in the format http://localhost:3000/api/auth/microsoft/callback.
+
+### Step 3: Obtain Application (Client) ID and Directory (Tenant) ID
+
+1. After your application has been created, copy the Application (client) ID: You'll need both the client ID and the client secret in order to configure Microsoft Online as a social login provider.
+
+### Step 4: Generate and Save Client Secret
+
+1. In the app registration, go to "Certificates & secrets."
+2. Under "Client secrets," click on "New client secret."
+3. Provide a description, choose an expiration, and click "Add."
+4. Note the generated client secret value immediately as it will not be visible again.
+
+### Step 5: Configure Authentication
+
+1. In the app registration, go to "Authentication."
+2. Configure the platform (Web or Mobile) and set the redirect URIs.
+3. Save your changes.
+
+### Step 6: Set API Permissions
+
+1. In the app registration, go to "API permissions."
+2. Click on "Add a permission" and choose the appropriate APIs (e.g., Microsoft Graph).
+3. Configure delegated or application permissions as needed.
+4. Grant admin consent if required.
+
+### Step 7: Create/Edit a .env File
+
+1. In the root directory of your project, create a file named .env.
+2. Add the following lines to the .env file:
+
+```
+# Microsoft OAuth Configuration
+MICROSOFT_GRAPH_API_URL=https://graph.microsoft.com/v1.0/me
+MICROSOFT_AUTHORIZATION_URL=https://login.microsoftonline.com/common/oauth2/v2.0/authorize
+MICROSOFT_TOKEN_URL=https://login.microsoftonline.com/common/oauth2/v2.0/token
+MICROSOFT_CLIENT_ID=YOUR_CLIENT_ID
+MICROSOFT_CLIENT_SECRET=YOUR_CLIENT_SECRET
+MICROSOFT_CALLBACK_URL=http://localhost:3000/api/auth/microsoft/callback
+```

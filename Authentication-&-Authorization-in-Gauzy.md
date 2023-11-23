@@ -359,47 +359,78 @@ LINKEDIN_CALLBACK_URL=http://localhost:3000/api/auth/linkedin/callback
 
 ### Step 1: Register a Microsoft Application (Create a Microsoft Online app for social login)
 
-1. Go to the Azure portal at (https://portal.azure.com).
-2. Sign in with your Microsoft account or create a new account if needed.
-3. From the portal home page, click the navigation menu, click All Services:
-4. On the All services page, in the navigation pane, click Identity, and then, in the primary pane, click App registrations:
+> 1. Go to the Azure portal at (https://portal.azure.com).
+> 2. Sign in with your Microsoft account or create a new account if needed.
+> 3. From the portal home page, click the navigation menu, click All Services:
+> 4. On the All services page, in the navigation pane, click Identity, and then, in the primary pane, click App registrations:
+
+![microsoft-menu](https://github.com/ever-co/ever-gauzy/assets/41804588/7142c6e6-08a9-4b9c-8d91-8b94ae10709b)
 
 ### Step 2: Create a New App Registration
 
-1. In the Azure portal, navigate to "Azure Active Directory" > "App registrations."
-2. On the App registrations page, click New Registration:
-3. Fill in the required information, including the application name and supported account types.
-4. In the Supported account types section, select Accounts in any organizational directory (Any Azure AD directory – Multi-Tenant and personal Microsoft accounts (e.g., Skype, Xbox):
-5. Set the redirect URI(s) where Microsoft will redirect users after they grant access. Typically, it's in the format http://localhost:3000/api/auth/microsoft/callback.
+> 1. In the Azure portal, navigate to "Azure Active Directory" > "App registrations."
 
-### Step 3: Obtain Application (Client) ID and Directory (Tenant) ID
+![microsoft-app-registrations](https://github.com/ever-co/ever-gauzy/assets/41804588/2ea466d0-d5fd-4935-8725-5db9afdbea1a)
 
-1. After your application has been created, copy the Application (client) ID: You'll need both the client ID and the client secret in order to configure Microsoft Online as a social login provider.
+> 2. On the App registrations page, click New Registration:
 
-### Step 4: Generate and Save Client Secret
+![microsoft-new-registration](https://github.com/ever-co/ever-gauzy/assets/41804588/19e04103-ec05-42db-9a8a-53ae7c3822cc)
 
-1. In the app registration, go to "Certificates & secrets."
-2. Under "Client secrets," click on "New client secret."
-3. Provide a description, choose an expiration, and click "Add."
-4. Note the generated client secret value immediately as it will not be visible again.
+> 3. Fill in the required information, including the application name and supported account types.
 
-### Step 5: Configure Authentication
+![microsoft-app-name](https://github.com/ever-co/ever-gauzy/assets/41804588/9a2e1cca-7503-4143-9267-5def4212b30b)
 
-1. In the app registration, go to "Authentication."
-2. Configure the platform (Web or Mobile) and set the redirect URIs.
-3. Save your changes.
+> 4. In the Supported account types section, select Accounts in any organizational directory (Any Azure AD directory – Multi-Tenant and personal Microsoft accounts (e.g., Skype, Xbox):
 
-### Step 6: Set API Permissions
+![microsoft-account-type](https://github.com/ever-co/ever-gauzy/assets/41804588/c343d5d8-48d7-4a06-87f0-9a78ff167923)
 
-1. In the app registration, go to "API permissions."
-2. Click on "Add a permission" and choose the appropriate APIs (e.g., Microsoft Graph).
-3. Configure delegated or application permissions as needed.
-4. Grant admin consent if required.
+> 5. Set the redirect URI(s) where Microsoft will redirect users after they grant access. Typically, it's in the format http://localhost:3000/api/auth/microsoft/callback.
 
-### Step 7: Create/Edit a .env File
+![microsoft-add-redirect](https://github.com/ever-co/ever-gauzy/assets/41804588/16cd8ab1-b248-4521-a3af-4eefd6d3f36b)
 
-1. In the root directory of your project, create a file named .env.
-2. Add the following lines to the .env file:
+### Step 3: Obtain Application (Client) ID and Client Secret
+
+> 1. After your application has been created, copy the Application (client) ID: You'll need both the client ID and the client secret in order to configure Microsoft Online as a social login provider.
+
+![image](https://github.com/ever-co/ever-gauzy/assets/41804588/d6ce9536-dcd3-4f5c-ab4b-b560fcfebc1a)
+
+> 2. In the app registration, go to "Certificates & secrets."
+
+![microsoft-manage-menu](https://github.com/ever-co/ever-gauzy/assets/41804588/59fe6e4b-f1c6-449d-a41a-ee5ccd1c571c)
+
+> 3. Under "Client secrets," click on "New client secret."
+
+![microsoft-new-client-secret](https://github.com/ever-co/ever-gauzy/assets/41804588/8a0de007-b245-486c-853d-a7d18bff2a50)
+
+> 4. Provide a description, choose an expiration, and click "Add."
+
+![microsoft-add-secret-dialog](https://github.com/ever-co/ever-gauzy/assets/41804588/8ce21f68-f63f-4629-a48c-5abbadeb097e)
+
+> 5. Note the generated client secret value immediately as it will not be visible again.
+
+### Step 4: Configure Authentication
+
+> 1. In the app registration, go to "Authentication."
+> 2. Configure the platform (Web or Mobile) and set the redirect URIs.
+> 3. Save your changes.
+
+### Step 5: Set API Permissions
+
+> 1. In the app registration, go to "API permissions."
+
+![image](https://github.com/ever-co/ever-gauzy/assets/41804588/18db97f8-41b6-4ea3-bb51-55f66d18311d)
+
+> 2. Click on "Add a permission" and choose the appropriate APIs (e.g., Microsoft Graph).
+
+![image](https://github.com/ever-co/ever-gauzy/assets/41804588/fb5727d9-ccd7-4bd6-af61-50beeefc2ed3)
+
+> 3. Configure delegated or application permissions as needed.
+> 4. Grant admin consent if required.
+
+### Step 6: Create/Edit a .env File
+
+> 1. In the root directory of your project, create a file named .env.
+> 2. Add the following lines to the .env file:
 
 ```
 # Microsoft OAuth Configuration

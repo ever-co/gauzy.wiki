@@ -259,7 +259,7 @@ GAUZY_GITHUB_OAUTH_CALLBACK_URL=http://localhost:3000/api/auth/github/callback
 
 > 2. Under "App permissions," choose the appropriate level of access.
 
-![image](https://github.com/ever-co/ever-gauzy/assets/41804588/f31c3e48-b982-4add-afb9-8de9fef51a05)
+![image](https://github.com/ever-co/ever-gauzy/assets/41804588/100d7bc1-da3e-4eb7-89c9-31d4c9d6a934)
 
 > 3. Save your changes.
 

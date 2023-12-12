@@ -2,6 +2,10 @@
 
 Please see https://github.com/ever-co/ever-gauzy/wiki/Gauzy-Server
 
+# Using Helm in Kubernetes
+
+Please see https://charts.ever.co and https://github.com/ever-co/ever-charts
+
 # Setup in DigitalOcean
 
 1) Fork Gauzy Platform repo (private or public)

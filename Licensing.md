@@ -8,7 +8,7 @@ _**IMPORTANT: below is not legal advice. Please consult your lawyer / your own a
 
 ## Our Open-Source Licenses
 
-If you distribute, host, or create derivative works of the Ever Gauzy Platform and Ever Demand Platform software over the network, the GNU AGPL v3 license requires that you also distribute the complete, corresponding source code of the combined work under the same GNU AGPL v3 license. This requirement applies whether or not you modified our platforms. Please consult the license [here](https://www.gnu.org/licenses/agpl-3.0.en.html) or review the FAQs below.
+If you distribute, host, or create derivative works of the Ever Gauzy Platform and Ever Demand Platform software over the network, the GNU AGPL v3 license requires that you also distribute the complete, corresponding source code of the combined work under the same GNU AGPL v3 license. This requirement applies whether or not you modify our platforms. Please consult the license [here](https://www.gnu.org/licenses/agpl-3.0.en.html) or review the FAQs below. In short, to self-host our platform, you must respect the terms of the [AGPLv3 license](https://www.gnu.org/licenses/agpl-3.0.en.html) which you normally don't have to worry about for personal use.
 
 One of the main requirements for using the AGPLv3 open-source software is to keep changes in the source code under the same license and make them public. For example, make a public fork on Github of our repositories and make changes there. Do not modify or remove the AGPL v3 license from your fork!
 
@@ -35,7 +35,7 @@ We recommend the [Free Software Foundation’s interpretation](https://www.gnu.o
 
 ### Making combined or derivative works of Ever Gauzy and Ever Demand Platforms
 
-Creating combined or derivative works of our software requires all such works to be released under the same license.
+Creating combined or derivative works of our software requires all such works to be released under the same license. So to re-expose any parts of the Ever Gauzy Platform to your users as a feature of your product (e.g. Whitelabel), or to build a feature on top of Ever Gauzy Platform, to comply with AGPLv3 your product must be licensed under AGPLv3 or you must get a commercial license.  
 
 If Ever Gauzy or Ever Demand source code is included in the same executable file, they are definitely combined in one program. If modules are designed to run linked together in a shared address space, that almost surely means combining them into one program.
 
@@ -63,7 +63,7 @@ However, suppose you want to "close" our source code and charge clients (or even
 
 It's the same with almost any GPL / AGPL-based project... You can use it for yourself, but it's expensive to "resell" unless you can share your code changes in public (giving it for free with "private" code changes is still considered "resell")
 
-So to summarize: if you can go with our community editions (AGPL v3) for your Whitelabel, we recommend using that, and you don't have to pay us any fees as long as you can comply with the AGPLv3 license. Of course, you will have to provide access to such public repos to your customers too, and it's important to note that if they will want to make any changes to the code, it's again will need to be public forks, etc. 
+So to summarize: if you can go with our community editions (AGPL v3) for your Whitelabel, we recommend using that, and you don't have to pay us any fees as long as you can comply with the AGPLv3 license. Of course, you will have to provide access to such public repos to your customers too, and it's important to note that if they want to make any changes to the code, it again will need to be public forks, etc. 
 
 Here are a few more examples:
 

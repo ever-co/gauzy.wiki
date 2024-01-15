@@ -24,15 +24,15 @@ Below is information about Gauzy build-in capabilities and ActivityWatch integra
 
 ## Setup Wizard Steps
 
-![Screen1](https://docs.gauzy.co/docs/assets/desktop/setup/screen1.png)
+![Screen1](https://docs.gauzy.co/desktop/setup/screen1.png)
 
-![Screen2](https://docs.gauzy.co/docs/assets/desktop/setup/screen2.png)
+![Screen2](https://docs.gauzy.co/desktop/setup/screen2.png)
 
-![Screen3](https://docs.gauzy.co/docs/assets/desktop/setup/screen3.png)
+![Screen3](https://docs.gauzy.co/desktop/setup/screen3.png)
 
-![Screen4](https://docs.gauzy.co/docs/assets/desktop/setup/screen4.png)
+![Screen4](https://docs.gauzy.co/desktop/setup/screen4.png)
 
-![Screen5](https://docs.gauzy.co/docs/assets/desktop/setup/screen5.png)
+![Screen5](https://docs.gauzy.co/desktop/setup/screen5.png)
 
 ## Building Manually
 
@@ -42,7 +42,7 @@ If you want to build a Desktop App manually, you need to run one of the followin
 - `yarn build:desktop:mac` for Mac
 - `yarn build:desktop:linux` for Linux
 
-After the build finished, you can find binary packages in the `dist/apps/desktop-packages` folder.
+After the build is finished, you can find binary packages in the `dist/apps/desktop-packages` folder.
 
 ## Troubleshooting
 

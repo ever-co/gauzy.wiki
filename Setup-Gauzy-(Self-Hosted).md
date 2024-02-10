@@ -1,14 +1,14 @@
-# Using pre-build Gauzy Server software
+# Using pre-build Ever Gauzy Server software
 
-Please see https://github.com/ever-co/ever-gauzy/wiki/Gauzy-Server
+Please see <https://github.com/ever-co/ever-gauzy/wiki/Gauzy-Server>.
 
 # Using Helm in Kubernetes
 
-Please see https://charts.ever.co and https://github.com/ever-co/ever-charts
+Please see <https://charts.ever.co> and <https://github.com/ever-co/ever-charts>.
 
 # Setup in DigitalOcean
 
-1) Fork Gauzy Platform repo (private or public)
+1) Fork Gauzy Platform repo (private or public).
 
 2) Run PostgreSQL DB in DigitalOcean (DO) and create an empty DB. Take connection parameters and add them to your GitHub Secrets into corresponding env vars:
 
@@ -19,9 +19,9 @@ Please see https://charts.ever.co and https://github.com/ever-co/ever-charts
 * DB_TYPE (e.g. "postgres" for PostgreSQL DB)
 * DB_USER (Username used to connect to DB)
 
-We recommend running the latest PostgreSQL (15.x) and also using connection pooling enabled for production workloads. Make sure you create a PostgreSQL cluster in the SAME region as your Kubernetes cluster.
+We recommend running the latest PostgreSQL (16.x) and also using connection pooling enabled for production workloads. Make sure you create a PostgreSQL cluster in the SAME region as your Kubernetes cluster.
 
-You need to create a special env var `DB_CA_CERT` for DO DB CA Certificate, use the Bash command below to get a value for it (assuming you saved the CA Cert file in `ca-certificate.crt` file):
+You need to create a special env var `DB_CA_CERT` for DO DB CA Certificate, use the Bash command below to get a value for it (assuming you saved the CA Cert file in the `ca-certificate.crt` file):
 
 ```bash
 base64 ca-certificate.crt
@@ -29,7 +29,7 @@ base64 ca-certificate.crt
 
 3) Create Kubernetes cluster (k8s) in DO (latest version). We recommend running at least 2 node clusters, each node with 8Gb RAM or more. Make sure it runs in the same region as your DB and make sure you allow connection to DB from that cluster (it's a setting of PostgreSQL DB in DO). Write down the name of the cluster you created, you will need to update it in our codebase.
 
-You need to define the env var that stores the DO access token: `DIGITALOCEAN_ACCESS_TOKEN` as it's used in the installation / configuration of `doctl` CLI:
+You need to define the env var that stores the DO access token: `DIGITALOCEAN_ACCESS_TOKEN` as it's used in the installation/configuration of `doctl` CLI:
 
 ```
 - name: Install doctl
@@ -45,7 +45,7 @@ You need to define the env var that stores the DO access token: `DIGITALOCEAN_AC
 
 6) Check k8s Manifest in <https://github.com/ever-co/ever-gauzy/blob/develop/.deploy/k8s/k8s-manifest.prod.yaml>. You mostly need to replace some parameters, such as domain names, certificate IDs in DO, etc. In addition, you need to replace our docker images for API and UI (e.g. "registry.digitalocean.com/ever/gauzy-api:latest") with your own images (e.g. if you copy to your own registry, recommended for production workloads) or use our public images (see https://github.com/orgs/ever-co/packages?repo_name=ever-gauzy)
 
-7) After you defined all Secrets in GitHub and changed manifests/workflows described above, you need to push your changes to the `develop` branch (if it's your default one) and next to the `master` branch to make sure deployment proceeds. As a result, you should be able to see Pods running in the k8s cluster: for API and for UI (frontend). 
+7) After you defined all Secrets in GitHub and changed manifests/workflows described above, you need to push your changes to the `develop` branch (if it's your default one) and next to the `master` branch to make sure deployment proceeds. As a result, you should be able to see Pods running in the k8s cluster: for API and UI (frontend). 
 
 We estimate it should take from a few hours to about 8 hours of work for a senior DevOps Engineer (depending on many factors) and if you want us to help with that setup, feel free to email to <ever@ever.tech>. The cost will be calculated on the exact amount of hour setup takes on the 35$ per hour rate.
 
@@ -96,7 +96,7 @@ You need to setup 2 parts of the Ever Gauzy platform on your server: Gauzy API a
 
 Please refer first to the basic steps outlined in our main README file here: https://github.com/ever-co/ever-gauzy#quick-start. You can use our pre-built Docker images or setup Manually on your server. 
 
-Below are some important notes in regard to a production setup.
+Below are some important notes regarding a production setup.
 
 a) Make sure you setup a separate PostgreSQL DB (server or service). We recommend cloud services, such as AWS RDS (e.g. Aurora PostgreSQL), DigitalOcean PostgreSQL, or similar.
 
@@ -112,7 +112,7 @@ c) Make sure you made relevant changes in the `.env` file in the root of mono-re
 
 Please refer first to the basic steps outlined in our main README file here: https://github.com/ever-co/ever-gauzy#quick-start. You can use our pre-built Docker images or setup Manually on your server. 
 
-Below are some important notes in regard to a production setup.
+Below are some important notes regarding a production setup.
 
 a) For production setup we recommend hosting Gauzy UI as a static build (e.g. in AWS S3 + Cloudfront or similar) or using [PM2](https://pm2.keymetrics.io).
 

@@ -1,6 +1,10 @@
 # Using pre-build Ever Gauzy Server software
 
-Please see <https://github.com/ever-co/ever-gauzy/wiki/Gauzy-Server>.
+We suggest trying the simplest & quickest way to setup Ever Gauzy Server using our prebuilt setup application.  
+
+It's a Desktop app that allows you to run Gauzy Server DB (optionally), Gauzy API, and host Gauzy UI frontend on a single server.
+
+Please see <https://github.com/ever-co/ever-gauzy/wiki/Gauzy-Server> for more information.
 
 # Using Helm in Kubernetes
 

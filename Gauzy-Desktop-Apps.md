@@ -1,7 +1,7 @@
 ## Desktop App Setup
 
--   Download Gauzy Desktop App for your OS from <https://github.com/ever-co/gauzy/releases>
--   Setup Gauzy Desktop App and run it
+-   Download the Ever Gauzy Desktop App for your OS from <https://github.com/ever-co/ever-gauzy-desktop/releases> or from official downloads page <https://gauzy.co/downloads>.
+-   Setup Gauzy Desktop App and run it.
 -   You can select all defaults, i.e., "Integrated" mode, "SQLite" DB, and "Default" port (that set port 5620 value for API). Click "Save," and after a couple of seconds (minutes), it will create a local SQLite DB
 -   Gauzy Desktop App is ready to use
 -   You can login with `admin@ever.co` and password `admin` to check Admin functionality. Note: an Admin user is not an employee, so you can't track time with this user.
@@ -57,7 +57,7 @@ After the build is finished, you can find binary packages in the `dist/apps/desk
 - if after installation, the timer does not make a screenshot,
 
 > - Jump to preferences --> Security & privacy,
-> - If it's already check, uncheck then check, it will solve you're issue
+> - If it's already checked, uncheck then check, it will solve you're issue
 
 <img width="1171" alt="Screen Shot 2022-08-23 at 11 14 00 AM" src="https://user-images.githubusercontent.com/45813955/203311774-996f67fc-8624-49f4-a481-3a0505c50427.png">
 

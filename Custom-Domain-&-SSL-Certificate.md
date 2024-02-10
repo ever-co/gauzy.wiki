@@ -24,4 +24,6 @@ When you finish the process, you should see the status "Active" in Cloudflare fo
 
 ![image](https://github.com/ever-co/ever-gauzy/assets/118497/d26b9e90-3cec-4230-a4be-f57d7cb1da94)
 
+# Use of Certificate in Ever Gauzy Server
 
+TODO

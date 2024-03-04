@@ -31,8 +31,8 @@ Replace `"your_email@example.com"` with your email address. This command will ge
 
 5. The SSH key pair will be generated. You will see output similar to:  
 ``` 
-Your identification has been saved in /home/your_username/.ssh/id_rsa.
-Your public key has been saved in /home/your_username/.ssh/id_rsa.pub.
+Your identification has been saved in /home/your_username/.ssh/id_rsa
+Your public key has been saved in /home/your_username/.ssh/id_rsa.pub
 ```
 
 ### Adding Public Key to DigitalOcean

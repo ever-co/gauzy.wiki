@@ -161,3 +161,191 @@ docker-compose version 1.29.2, build 5becea4c
 This confirms that Docker Compose has been installed on your system.
 
 You have now successfully installed Docker and Docker Compose on your Ubuntu system. You can proceed to use them to manage containers and multi-container applications efficiently.
+
+## Setup Docker-compose(Gauzy Api and nginx proxy) using CloudFlare own Certificate and Letsencrypt self assigned certificate
+
+### Docker-compose(Gauzy Api and nginx proxy)CloudFlare own Certificate 
+
+Create a directory `with-cloudflare` and within the directory create a docker-compose file for the gauzy api 
+`docker-compose.api.demo.template.yml`
+```yaml
+version: '3.8'
+
+services:
+  api:
+    #container_name: api-${ENV_NAME}
+    image: ghcr.io/ever-co/gauzy-api-demo:latest
+    deploy:
+      mode: replicated
+      replicas: 2
+    environment:
+      API_HOST: '0.0.0.0'
+      DEMO: '${DEMO:-true}'
+      NODE_ENV: '${NODE_ENV:-development}'
+      ADMIN_PASSWORD_RESET: '${ADMIN_PASSWORD_RESET:-}'
+      API_BASE_URL: '${API_BASE_URL:-http://localhost:3000}'
+      CLIENT_BASE_URL: '${CLIENT_BASE_URL:-http://localhost:4200}'
+      DB_TYPE: '${DB_TYPE:-better-sqlite3}'
+      DB_URI: '${DB_URI:-}'
+      DB_HOST: '${DB_HOST:-}'
+      DB_USER: '${DB_USER:-}'
+      DB_PASS: '${DB_PASS:-}'
+      DB_NAME: '${DB_NAME:-}'
+      DB_PORT: '${DB_PORT:-}'
+      DB_CA_CERT: '${DB_CA_CERT:-}'
+      DB_SSL_MODE: '${DB_SSL_MODE:-}'
+      DB_POOL_SIZE: '${DB_POOL_SIZE:-}'
+      DB_POOL_SIZE_KNEX: '${DB_POOL_SIZE_KNEX:-}'
+      REDIS_ENABLED: '${REDIS_ENABLED:-}'
+      REDIS_URL: '${REDIS_URL:-}'
+      CLOUD_PROVIDER: 'DO'
+      SENTRY_DSN: '${SENTRY_DSN:-}'
+      SENTRY_TRACES_SAMPLE_RATE: '${SENTRY_TRACES_SAMPLE_RATE:-}'
+      SENTRY_PROFILE_SAMPLE_RATE: '${SENTRY_PROFILE_SAMPLE_RATE:-}'
+      SENTRY_HTTP_TRACING_ENABLED: '${SENTRY_HTTP_TRACING_ENABLED:-}'
+      SENTRY_POSTGRES_TRACKING_ENABLED: '${SENTRY_POSTGRES_TRACKING_ENABLED:-}'
+      SENTRY_PROFILING_ENABLED: '${SENTRY_PROFILING_ENABLED:-}'
+      AWS_ACCESS_KEY_ID: '${AWS_ACCESS_KEY_ID:-}'
+      AWS_SECRET_ACCESS_KEY: '${AWS_SECRET_ACCESS_KEY:-}'
+      AWS_REGION: '${AWS_REGION:-}'
+      AWS_S3_BUCKET: '${AWS_S3_BUCKET:-}'
+      WASABI_ACCESS_KEY_ID: '${WASABI_ACCESS_KEY_ID:-}'
+      WASABI_SECRET_ACCESS_KEY: '${WASABI_SECRET_ACCESS_KEY:-}'
+      WASABI_REGION: '${WASABI_REGION:-}'
+      WASABI_SERVICE_URL: '${WASABI_SERVICE_URL:-}'
+      WASABI_S3_BUCKET: '${WASABI_S3_BUCKET:-}'
+      EXPRESS_SESSION_SECRET: '${EXPRESS_SESSION_SECRET:-}'
+      JWT_SECRET: '${JWT_SECRET:-}'
+      JWT_REFRESH_TOKEN_SECRET: '${JWT_REFRESH_TOKEN_SECRET:-}'
+      JWT_REFRESH_TOKEN_EXPIRATION_TIME: '${JWT_REFRESH_TOKEN_EXPIRATION_TIME:-}'
+      CLOUDINARY_API_KEY: '${CLOUDINARY_API_KEY:-}'
+      CLOUDINARY_API_SECRET: '${CLOUDINARY_API_SECRET:-}'
+      CLOUDINARY_CLOUD_NAME: '${CLOUDINARY_CLOUD_NAME:-}'
+      MAIL_FROM_ADDRESS: '${MAIL_FROM_ADDRESS:-}'
+      MAIL_HOST: '${MAIL_HOST:-}'
+      MAIL_PORT: '${MAIL_PORT:-}'
+      MAIL_USERNAME: '${MAIL_USERNAME:-}'
+      MAIL_PASSWORD: '${MAIL_PASSWORD:-}'
+      ALLOW_SUPER_ADMIN_ROLE: '${ALLOW_SUPER_ADMIN_ROLE:-}'
+      GOOGLE_CLIENT_ID: '${GOOGLE_CLIENT_ID:-}'
+      GOOGLE_CLIENT_SECRET: '${GOOGLE_CLIENT_SECRET:-}'
+      GOOGLE_CALLBACK_URL: '${GOOGLE_CALLBACK_URL:-}'
+      FACEBOOK_CLIENT_ID: '${FACEBOOK_CLIENT_ID:-}'
+      FACEBOOK_CLIENT_SECRET: '${FACEBOOK_CLIENT_SECRET:-}'
+      FACEBOOK_GRAPH_VERSION: '${FACEBOOK_GRAPH_VERSION:-}'
+      FACEBOOK_CALLBACK_URL: '${FACEBOOK_CALLBACK_URL:-}'
+      INTEGRATED_USER_DEFAULT_PASS: '${INTEGRATED_USER_DEFAULT_PASS:-}'
+      UPWORK_REDIRECT_URL: '${UPWORK_REDIRECT_URL:-}'
+      FILE_PROVIDER: '${FILE_PROVIDER:-}'
+      GAUZY_AI_GRAPHQL_ENDPOINT: '${GAUZY_AI_GRAPHQL_ENDPOINT:-}'
+      GAUZY_AI_REST_ENDPOINT: '${GAUZY_AI_REST_ENDPOINT:-}'
+      UNLEASH_APP_NAME: '${UNLEASH_APP_NAME:-}'
+      UNLEASH_API_URL: '${UNLEASH_API_URL:-}'
+      UNLEASH_INSTANCE_ID: '${UNLEASH_INSTANCE_ID:-}'
+      UNLEASH_REFRESH_INTERVAL: '${UNLEASH_REFRESH_INTERVAL:-}'
+      UNLEASH_METRICS_INTERVAL: '${UNLEASH_METRICS_INTERVAL:-}'
+      UNLEASH_API_KEY: '${UNLEASH_API_KEY:-}'
+      PM2_MACHINE_NAME: '${PM2_MACHINE_NAME:-}'
+      PM2_SECRET_KEY: '${PM2_SECRET_KEY:-}'
+      PM2_PUBLIC_KEY: '${PM2_PUBLIC_KEY:-}'
+      JITSU_SERVER_URL: '${JITSU_SERVER_URL:-}'
+      JITSU_SERVER_WRITE_KEY: '${JITSU_SERVER_WRITE_KEY:-}'
+      OTEL_ENABLED: '${OTEL_ENABLED:-}'
+      OTEL_EXPORTER_OTLP_TRACES_ENDPOINT: '${OTEL_EXPORTER_OTLP_TRACES_ENDPOINT:-}'
+      OTEL_EXPORTER_OTLP_HEADERS: '${OTEL_EXPORTER_OTLP_HEADERS:-}'
+      GAUZY_GITHUB_CLIENT_ID: '${GAUZY_GITHUB_CLIENT_ID:-}'
+      GAUZY_GITHUB_CLIENT_SECRET: '${GAUZY_GITHUB_CLIENT_SECRET:-}'
+      GAUZY_GITHUB_APP_PRIVATE_KEY: '${GAUZY_GITHUB_APP_PRIVATE_KEY:-}'
+      GAUZY_GITHUB_WEBHOOK_URL: '${GAUZY_GITHUB_WEBHOOK_URL:-}'
+      GAUZY_GITHUB_WEBHOOK_SECRET: '${GAUZY_GITHUB_WEBHOOK_SECRET:-}'
+      GAUZY_GITHUB_APP_NAME: '${GAUZY_GITHUB_APP_NAME:-}'
+      GAUZY_GITHUB_REDIRECT_URL: '${GAUZY_GITHUB_REDIRECT_URL:-}'
+      GAUZY_GITHUB_POST_INSTALL_URL: '${GAUZY_GITHUB_POST_INSTALL_URL:-}'
+      GAUZY_GITHUB_APP_ID: '${GAUZY_GITHUB_APP_ID:-}'
+      GAUZY_GITHUB_OAUTH_CLIENT_ID: '${GAUZY_GITHUB_OAUTH_CLIENT_ID:-}'
+      GAUZY_GITHUB_OAUTH_CLIENT_SECRET: '${GAUZY_GITHUB_OAUTH_CLIENT_SECRET:-}'
+      GAUZY_GITHUB_OAUTH_CALLBACK_URL: '${GAUZY_GITHUB_OAUTH_CALLBACK_URL:-}'
+      JITSU_BROWSER_URL: '${JITSU_BROWSER_URL:-}'
+      JITSU_BROWSER_WRITE_KEY: '${JITSU_BROWSER_WRITE_KEY:-}'
+      MAGIC_CODE_EXPIRATION_TIME: '${MAGIC_CODE_EXPIRATION_TIME:-}'
+      APP_NAME: '${APP_NAME:-}'
+      APP_LOGO: '${APP_LOGO:-}'
+      APP_SIGNATURE: '${APP_SIGNATURE:-}'
+      APP_LINK: '${APP_LINK:-}'
+      APP_EMAIL_CONFIRMATION_URL: '${APP_EMAIL_CONFIRMATION_URL:-}'
+      APP_MAGIC_SIGN_URL: '${APP_MAGIC_SIGN_URL:-}'
+      COMPANY_LINK: '${COMPANY_LINK:-}'
+      COMPANY_NAME: '${COMPANY_NAME:-}'
+
+    entrypoint: './entrypoint.prod.sh'
+    command: ['node', 'main.js']
+    restart: on-failure
+    ports:
+      - '3000'
+     # '3000-3001:'${API_PORT:-3000}''
+    networks:
+      - overlay
+
+volumes:
+  certificates: {}
+
+networks:
+  overlay:
+    driver: bridge
+```
+
+within the same directory create another docker-compose file for the nginx proxy `docker-compose.api.demo.cloudflare.pre.yml`
+```yaml
+version: '3.8'
+
+services:
+  nginx:
+    image: nginx:latest
+    volumes:
+      - ./nginx.demo.pre.cloudflare.conf:/etc/nginx/nginx.conf:ro
+      - ./ingress.api.crt:/etc/nginx/ssl/fullchain.pem
+      - ./ingress.api.key:/etc/nginx/ssl/privkey.pem
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+    networks:
+      - with-cloudflare_overlay
+volumes:
+  certificates: {}
+
+networks:
+  with-cloudflare_overlay:
+    external: true      
+```
+Then create the nginx config file in the same directory which will be mounted to the nginx service volume `nginx.demo.pre.cloudflare.conf`
+
+```yaml
+user nginx;
+events {
+    worker_connections 1024;
+}
+http {
+    server {
+        listen 80;
+        server_name apidemodt.gauzy.co;
+
+        location / {
+            return 301 https://$host$request_uri;
+        }
+    }
+    server {
+        listen 443 ssl;
+        server_name apidemodt.gauzy.co;
+
+        ssl_certificate /etc/nginx/ssl/fullchain.pem;
+        ssl_certificate_key /etc/nginx/ssl/privkey.pem;
+
+        location / {
+           proxy_pass http://api:3000;
+        }
+    }  
+}
+```
+
+**NB:** the server_name must match the domain which has been configured with the certifcates 

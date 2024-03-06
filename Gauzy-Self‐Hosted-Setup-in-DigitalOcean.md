@@ -166,7 +166,7 @@ You have now successfully installed Docker and Docker Compose on your Ubuntu sys
 
 ### Docker-compose(Gauzy Api and nginx proxy)CloudFlare own Certificate 
 
-Create a directory `with-cloudflare` and within the directory create a docker-compose file for the gauzy api 
+Create a directory `with-cloudflare` and within the directory create another directory called `demo`, then create a docker-compose file for the gauzy api 
 `docker-compose.api.demo.template.yml`
 ```yaml
 version: '3.8'
@@ -294,7 +294,7 @@ networks:
     driver: bridge
 ```
 
-within the same directory create another docker-compose file for the nginx proxy `docker-compose.api.demo.cloudflare.pre.yml`
+within the same `demo` directory create another docker-compose file for the nginx proxy `docker-compose.api.demo.cloudflare.pre.yml`
 ```yaml
 version: '3.8'
 

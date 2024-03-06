@@ -442,7 +442,7 @@ server {
 ### Github Action Workflow
 
 #### Workflow for deploying the Gauzy API Docker-compose
-Create a file called `deploy-do-droplet-demo.yml`
+Create a file called `deploy-do-droplet-demo.yml` in the `.github/workflows` directory
 ```yaml
 name: Deploy to DigitalOcean Droplet Demo
 
@@ -656,8 +656,7 @@ jobs:
 ```
 
 #### Workflow for deploying the Nginx Proxy Docker-compose
-Create a file called `deploy-do-droplet-pre-demo.yml`
-
+Create a file called `deploy-do-droplet-pre-demo.yml` in the `.github/workflows` directory
 ```yaml
 name: Deploy to DigitalOcean Droplet Demo
 

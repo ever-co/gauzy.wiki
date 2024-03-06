@@ -261,7 +261,7 @@ http {
 **NB:** the server_name must match the domain which has been configured with the certifcates 
 
 ### Docker-compose(Gauzy Api and nginx proxy) Letsencrypt self signed Certificate 
-Create a directory `with-letsencrypt` and within the directory create a docker-compose file for the gauzy api 
+Create a directory `with-letsencrypt` and within the directory create another directory `demo`, then create a docker-compose file for the gauzy api 
 `docker-compose.api.demo.template.yml`
 ```yaml
 version: '3.8'
@@ -389,7 +389,7 @@ networks:
     driver: bridge
 ```
 
-within the same directory create another docker-compose file for the nginx proxy `docker-compose.api.demo.letsencrypt.pre.yml`
+within the same `demo` directory create another docker-compose file for the nginx proxy `docker-compose.api.demo.letsencrypt.pre.yml`
 ```yaml
 version: '3.8'
 

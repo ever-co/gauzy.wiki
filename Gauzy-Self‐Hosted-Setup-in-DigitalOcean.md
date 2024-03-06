@@ -395,25 +395,29 @@ version: '3.8'
 
 services:
   proxy:
-    image: staticfloat/nginx-certbot
+    image: jonasal/nginx-certbot:latest
     restart: always
     environment:
       CERTBOT_EMAIL: "ever@ever.tech"
+    env_file:
+      - ./nginx-certbot.env
     ports:
       - "80:80"
       - "443:443"
     networks:
-      - with-letsencrypt_overlay
+      - demo_overlay
     volumes:
-      - ./demo.conf.d:/etc/nginx/user.conf.d:ro
+      - nginx_secrets:/etc/letsencrypt
+      - ./user_conf.d:/etc/nginx/user_conf.d
 volumes:
+  nginx_secrets: {}
   certificates: {}
 
 networks:
-  with-letsencrypt_overlay:
+  demo_overlay:
     external: true
 ```
-Then create the nginx config directory and within the nginx config directory create `nginx.conf` file `demo.conf.d/nginx.conf`
+Then create the nginx config directory called `user_conf.d` and within the nginx config directory create `nginx.conf` file `user_conf.d/nginx.conf`
 
 ```yaml
 server {
@@ -421,6 +425,10 @@ server {
     server_name         apidemodts.gauzy.co;
     ssl_certificate     /etc/letsencrypt/live/apidemodts.gauzy.co/fullchain.pem;
     ssl_certificate_key /etc/letsencrypt/live/apidemodts.gauzy.co/privkey.pem;
+    ssl_trusted_certificate /etc/letsencrypt/live/apidemodts.gauzy.co/chain.pem;
+
+    # Load the Diffie-Hellman parameter.
+    ssl_dhparam /etc/letsencrypt/dhparams/dhparam.pem;
 
     location / {
         proxy_pass http://api:3000;

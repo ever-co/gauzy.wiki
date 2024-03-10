@@ -1,6 +1,26 @@
+# DigitalOcean App Platform
+
+Setup on the DigitalOcean App Platform
+
+1. Make sure GitHub Secret `DIGITALOCEAN_ACCESS_TOKEN` is set to your DigitalOcean access token that has enough privileges to create/update DigitalOcean App Platform applications.
+
+2. Our existing GitHub actions are used to create 3 separate "Apps" in DigitalOcean, one for each environment, e.g. `ever-gauzy-demo`, `ever-gauzy-stage` and `ever-gauzy-prod`
+
+3. Check [.github/workflows/deploy-do-app-platform-demo.yml](https://github.com/ever-co/ever-gauzy/blob/develop/.github/workflows/deploy-do-app-platform-demo.yml), [.github/workflows/deploy-do-app-platform-stage.yml](https://github.com/ever-co/ever-gauzy/blob/develop/.github/workflows/deploy-do-app-platform-stage.yml) and [.github/workflows/deploy-do-app-platform-prod.yml](https://github.com/ever-co/ever-gauzy/blob/develop/.github/workflows/deploy-do-app-platform-prod.yml)
+
+4. Each GitHub action creates or updates a separate DO App and assigns a custom Domain name to each env (see APP_DOMAIN env var)
+
+5. You can define the type of instance (size) in the `INSTANCE_SIZE` env var (see possible values in the following [link](https://www.digitalocean.com/community/questions/app-platform-instance_size_slug-options)) and count in the `INSTANCE_COUNT` env var. We recommend using 1 instance in the `demo` env and at least 2 instances in the `stage` env. Make sure you are using a `professional` instance size and at least 2 instances for `prod` environment.
+
+6. Important to make sure `DEMO` env var is set to `false` for `prod` environment. We also recommend to set `ADMIN_PASSWORD_RESET` to `false` for production.
+
+7. As with any other setup of our platform, make sure  `API_BASE_URL` is set to the URL on which you would like to have API exposed and `CLIENT_BASE_URL` should be set to the URL on which you will have client-side UI loaded.
+
+8. You can also research [.do/app.yaml](https://github.com/ever-co/ever-gauzy/blob/develop/.do/app.yaml) file that is used as a template to define the DO App Platform application. Important to note that you will have to configure `services/image/registry_type`  ,`services/image/registry`, and `services/image/repository` to use your own DigitalOcean or DockerHub Container Registry, please refer to DO documentation about those parameters.
+
 # DigitalOcean Droplets
 
-We support deployment of Ever Gauzy Platform into 3 separate droplets in DigitalOcean, one Droplet for each environment (demo,stage,prod)
+We support the deployment of the Ever Gauzy Platform into 3 separate droplets in DigitalOcean, one Droplet for each environment (demo, stage, prod)
 
 1. `deploy-do-droplet-pre-demo.yml` and  `.deploy/ssh/docker-compose.api.demo.pre.yml`  - those prepare DO Droplet #1 with Demo env by installing and configured nginx proxy with either CF or LetsEncrypt certificate, depending on the env var`INGRESS_CERT_TYPE=letsencrypt | cloudflare` set value
 2. `deploy-do-droplet-pre-stage.yml` and  `.deploy/ssh/docker-compose.api.stage.pre.yml`  - those prepare DO Droplet #2 with Stage env by installing and configured nginx proxy with either CF or LetsEncrypt certificate, depending on the env var`INGRESS_CERT_TYPE=letsencrypt | cloudflare` set value

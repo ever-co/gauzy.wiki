@@ -44,6 +44,10 @@ If you want to build a Desktop App manually, you need to run one of the followin
 
 After the build is finished, you can find binary packages in the `dist/apps/desktop-packages` folder.
 
+## Debugging
+
+See [Debugging Gauzy Desktop Apps](https://github.com/ever-co/ever-gauzy/wiki/Debugging-Gauzy-Desktop-Apps).
+
 ## Troubleshooting
 
 ### Common

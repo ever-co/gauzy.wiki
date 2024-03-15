@@ -1,5 +1,3 @@
-# How to build & run multiple Gauzy Desktop Timer instances
-
 ### To run multiple Gauzy Desktop Timer instances, you have to change these vars in the env files:
 - `DESKTOP_TIMER_APP_NAME='gauzy-desktop-timer'`
 

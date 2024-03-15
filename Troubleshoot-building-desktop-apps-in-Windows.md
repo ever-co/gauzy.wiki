@@ -1,5 +1,3 @@
-# Troubleshoot building desktop apps in Windows
-
 ### 1- Install [Python From Microsoft Store](https://apps.microsoft.com/search/publisher?name=Python%20Software%20Foundation&publisher=Python%20Software%20Foundation&hl=en-us&gl=US)
 ### 2- After installing [Visual Studio Community](https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=Community) on the setup make sure to check the Component `Desktop development with C++`
 ![image](https://github.com/ever-co/ever-gauzy/assets/78637183/65661c8d-c531-4c3f-8c0d-1f318703a956)

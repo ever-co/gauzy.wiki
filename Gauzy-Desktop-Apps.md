@@ -73,6 +73,8 @@ After the build is finished, you can find binary packages in the `dist/apps/desk
 
 ### Windows
 
+See [Troubleshoot building desktop apps on Windows](https://github.com/ever-co/ever-gauzy/wiki/Troubleshoot-building-desktop-apps-on-Windows).
+
 #### Desktop App
 
 - By default, Gauzy Desktop App should be installed in the folder `C:\Users\%USERNAME%\AppData\Roaming\gauzy-desktop`

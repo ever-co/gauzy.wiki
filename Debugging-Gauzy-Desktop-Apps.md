@@ -35,7 +35,7 @@
 
     How to run script after change **Electron** files
  	— yarn prepare:desktop
-	— npx electron ./dist/apps/desktop/apps/desktop/src/
+	— npx electron ./dist/apps/desktop/
 
 — After change **Angular** files are below
  	— apps/dekstop/* (except index.ts)
@@ -43,10 +43,10 @@
 
  	How to run script after change **Angular** files
  	— yarn ng build desktop --prod --base-href ./
-	— npx electron ./dist/apps/desktop/apps/desktop/src/
+	— npx electron ./dist/apps/desktop/
 
 — After change **Gauzy Api/Web** 
 	— yarn build:desktop
-	— npx electron ./dist/apps/desktop/apps/desktop/src/
+	— npx electron ./dist/apps/desktop/
 
 ```

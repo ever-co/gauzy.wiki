@@ -1,5 +1,6 @@
 ## How to debug Gauzy Desktop Apps using VS Code?
-### How to debug **DESKTOP-TIMER** app without build to execute file.
+
+### How to debug **DESKTOP TIMER** app without building executable file.
 
 ```
 — After change **Electron** files are below
@@ -7,7 +8,7 @@
  	— libs/desktop-libs/*
  	— libs/desktop-window/*
 
-    How to run script after change **Electron** files
+    How to run a script after changing **Electron** files
  	— yarn run prepare:desktop-timer
  	— npx electron ./dist/apps/desktop-timer/
 
@@ -25,7 +26,7 @@
 
 ```
 
-### How to debug **DESKTOP APP** app without build to execute file.
+### How to debug **DESKTOP APP** app without building executable file.
 
 ```
 — After change **Electron** files are below
@@ -50,3 +51,4 @@
 	— npx electron ./dist/apps/desktop/
 
 ```
+

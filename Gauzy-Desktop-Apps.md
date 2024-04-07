@@ -75,6 +75,16 @@ See [Debugging Gauzy Desktop Apps](https://github.com/ever-co/ever-gauzy/wiki/De
 - Add Gauzy Desktop Timer again to accessibility by clicking (+).
 - Launch Gauzy Desktop Timer and start.
 
+### Ubuntu / Linux
+
+Check logs using commands below:
+
+- `cd ~/".config/Gauzy Server"`
+- `ls -la`
+- check if you have 'logs' directory
+- `cd logs`
+- `cat main.log` (or `less main.log`)
+
 ### Windows
 
 See [Troubleshoot building desktop apps on Windows](https://github.com/ever-co/ever-gauzy/wiki/Troubleshoot-building-desktop-apps-on-Windows).

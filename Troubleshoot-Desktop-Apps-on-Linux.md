@@ -10,7 +10,27 @@ Check logs using the commands below:
 
 # Timer Permissions
 
-...
+Gauzy Desktop Timer continuously request screen sharing permissions on Ubuntu 22.04. This often happens because these applications struggle to take screenshots when 'Wayland' (which is default) is used.
+
+**Here’s how you can fix it ?**
+
+*  First, check your session type by running:
+
+`echo $XDG_SESSION_TYPE`
+
+
+If the output is 'wayland' (and not 'x11'), proceed to the next step.
+
+
+*  Open the GDM3 configuration file in a text editor with root permissions:
+
+`sudo gedit /etc/gdm3/custom.conf`
+
+In the editor, find the line #WaylandEnable=false and uncomment it (remove the # at the beginning).
+
+Save the file and restart your computer for the changes to take effect.
+
+This should resolve the screen capture issue by switching your session to use X11 instead of Wayland.
 
 # ActivityWatch
 

@@ -1,3 +1,17 @@
+# Logs
+
+#### Desktop App
+
+- By default, Gauzy Desktop App should be installed in the folder `C:\Users\%USERNAME%\AppData\Roaming\gauzy-desktop`
+- check logs in `C:\Users\%USERNAME%\AppData\Roaming\gauzy-desktop\logs\main.log` file for Desktop App
+
+#### Desktop Timer App
+
+- By default, Gauzy Desktop Timer App should be installed in the folder `C:\Users\%USERNAME%\AppData\Roaming\gauzy-desktop-timer`
+- check logs in `C:\Users\%USERNAME%\AppData\Roaming\gauzy-desktop-timer\logs\main.log` file for Desktop Timer App
+
+# Building
+
 1. Install [Python From Microsoft Store](https://apps.microsoft.com/search/publisher?name=Python%20Software%20Foundation&publisher=Python%20Software%20Foundation&hl=en-us&gl=US)
 
 2. After installing [Visual Studio Community](https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=Community) on the setup make sure to check the Component `Desktop development with C++`

@@ -77,27 +77,11 @@ See [Debugging Gauzy Desktop Apps](https://github.com/ever-co/ever-gauzy/wiki/De
 
 ### Ubuntu / Linux
 
-Check logs using commands below:
-
-- `cd ~/".config/Gauzy Server"`
-- `ls -la`
-- check if you have 'logs' directory
-- `cd logs`
-- `cat main.log` (or `less main.log`)
+See [Troubleshoot Desktop Apps on Linux](https://github.com/ever-co/ever-gauzy/wiki/Troubleshoot-Desktop-Apps-on-Linux).
 
 ### Windows
 
-See [Troubleshoot building desktop apps on Windows](https://github.com/ever-co/ever-gauzy/wiki/Troubleshoot-building-desktop-apps-on-Windows).
-
-#### Desktop App
-
-- By default, Gauzy Desktop App should be installed in the folder `C:\Users\%USERNAME%\AppData\Roaming\gauzy-desktop`
-- check logs in `C:\Users\%USERNAME%\AppData\Roaming\gauzy-desktop\logs\main.log` file for Desktop App
-
-#### Desktop Timer App
-
-- By default, Gauzy Desktop Timer App should be installed in the folder `C:\Users\%USERNAME%\AppData\Roaming\gauzy-desktop-timer`
-- check logs in `C:\Users\%USERNAME%\AppData\Roaming\gauzy-desktop-timer\logs\main.log` file for Desktop Timer App
+See [Troubleshoot Desktop Apps on Windows](https://github.com/ever-co/ever-gauzy/wiki/Troubleshoot-Desktop-Apps-on-Windows).
 
 ## How to build & run multiple Gauzy Desktop Timer instances
 

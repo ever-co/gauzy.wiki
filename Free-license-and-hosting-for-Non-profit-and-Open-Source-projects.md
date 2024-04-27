@@ -1,12 +1,12 @@
 We support the open-source community. 
 
-If you're building awesome non-profit/open-source projects, we're happy to help and will provide Ever Gauzy Enterprise edition license and free hosting option! 
+If you're building awesome non-profit/open-source projects, we're happy to help and will provide an Ever Gauzy Enterprise edition license and free hosting option! 
 
 Feel free to contact us at <mailto:ever@ever.co> to make a request, **subject to the criteria described below**.
 
-Before requesting license & free hosting, please ensure that your project meets the following criteria:
+Before requesting a license & free hosting, please ensure that your project meets the following criteria:
 
-- Your organization is registered as non-profit / your project is non-profit.
+- Your organization is registered as a non-profit / your project is non-profit.
 
 OR
 
@@ -16,11 +16,11 @@ OR
 - You are the project lead.
 - You have been working on your open-source project for at least three months.
 - You have an active community of collaborators.
-- You release updated builds on a regular basis.
+- You release updated builds regularly.
 
 Please provide the following details in your request:
 - Project / Organization name
-- Project License (if applies) or prove of non-profit for your organization/project
+- Project License (if applies) or proof of non-profit for your organization/project
 - Project / Organization Website URL
 - Describe your project/organization in as much detail as possible
 - Your name

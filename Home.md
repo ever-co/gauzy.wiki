@@ -5,7 +5,7 @@
 * https://www.youtube.com/watch?v=CzrpsJ1mbzc - Introduction for Developers (covers Ever Gauzy & Ever Demand Platforms, ~30 min)
 * https://www.youtube.com/watch?v=vfz1gQiM-VU - Introduction for DevOps, Deployments, and Self-hosted (~25 min)
 
-Note: we suggest to subscribe to our Youtube channel https://www.youtube.com/@everco.
+Feel free to subscribe to our Youtube channel - https://www.youtube.com/@everco.
 
 ## About
 

@@ -2,8 +2,10 @@
 
 ## Video Introductions
 
-* https://www.loom.com/share/ff9a9b1fa3a849cca5cf68a6d502443b - Introduction for Developers (covers Ever Gauzy & Ever Demand Platforms, ~30 min)
-* https://capture.dropbox.com/ixGHSEATmInonrR3 - Introduction for DevOps, Deployments, and Self-hosted (~25 min)
+* https://www.youtube.com/watch?v=CzrpsJ1mbzc - Introduction for Developers (covers Ever Gauzy & Ever Demand Platforms, ~30 min)
+* https://www.youtube.com/watch?v=vfz1gQiM-VU - Introduction for DevOps, Deployments, and Self-hosted (~25 min)
+
+Note: we suggest to subscribe to our Youtube channel https://www.youtube.com/@everco.
 
 ## About
 
@@ -40,11 +42,11 @@
 
 ## Our Services
 
-Our [Bulgarian R&D company](https://ever.tech) does services for different customers (only on per hour basis).  
-Please see our agency <https://upwork.com/ag/ever>, where you can easily invite us to work on your amazing projects.  
+Our [Bulgarian R&D company](https://ever.tech) does services for different customers (only on a per-hour basis).  
+Please see our agency <https://upwork.com/ag/ever>, where you can invite us to work on your amazing projects.  
 See also our company profile on [LinkedIn](https://www.linkedin.com/company/ever-technologies).
 
-In order to better understand how we work, feel free to read the following:
+To better understand how we work, feel free to read the following:
 
 * [On Projects Estimates](https://github.com/ever-co/gauzy/wiki/On-Projects-Estimates)
 * [On Design Estimates](https://github.com/ever-co/gauzy/wiki/On-Design-Estimates)

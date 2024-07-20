@@ -63,7 +63,16 @@ See [Debugging Gauzy Desktop Apps](https://github.com/ever-co/ever-gauzy/wiki/De
 > - Jump to preferences --> Security & privacy,
 > - If it's already checked, uncheck then check, it will solve you're issue
 
+> - Monterey version
+
 <img width="1171" alt="Screen Shot 2022-08-23 at 11 14 00 AM" src="https://user-images.githubusercontent.com/45813955/203311774-996f67fc-8624-49f4-a481-3a0505c50427.png">
+
+> - Somona version
+
+<img width="743" alt="Screenshot 2024-07-20 at 20 51 33" src="https://github.com/user-attachments/assets/88485a39-8eae-4b79-ae15-bb4d526f3c8a">
+<img width="743" alt="Screenshot 2024-07-20 at 20 51 43" src="https://github.com/user-attachments/assets/22365c32-bb74-423b-9f59-12e9e62ca702">
+
+
 
 - if after installation, you keep seeing an "Accessibility Access" popup
 

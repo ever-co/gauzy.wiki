@@ -100,9 +100,9 @@ To be able to run multiple Desktop App instances on your PC/Mac, please see [How
 
 By default, Desktop apps writes logs to the following locations:
 
-on Linux: ~/.config/{app name}/logs/main.log
-on macOS: ~/Library/Logs/{app name}/main.log
-on Windows: %USERPROFILE%\AppData\Roaming\{app name}\logs\main.log
+- on Linux: ~/.config/{app name}/logs/main.log
+- on macOS: ~/Library/Logs/{app name}/main.log
+- on Windows: %USERPROFILE%\AppData\Roaming\{app name}\logs\main.log
 
 ## Legal Notice
 

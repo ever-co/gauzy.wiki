@@ -11,7 +11,7 @@ Please do NOT mix users/employees in your code! In 99% if you need to add proper
 During the onboarding process in Gauzy, a user signed up with the role of **employee**. Later, they created another organization within the same tenant, raising an important question:
 
 - **Question:** If a user is associated with multiple organizations, how should their roles be managed across these organizations?
-- **Answer:** A user can have a unique role for each organization within the same tenant. However, a user can only have one specific role per organization.
+- **Answer:** A user can only have one unique role at the tenant level, not per organization. This means that their role is consistent across all organizations within the same tenant. For example, if a user is an Admin, they are an Admin for all organizations in that tenant.
 
 ---
 

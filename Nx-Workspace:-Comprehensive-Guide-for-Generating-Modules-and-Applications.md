@@ -29,7 +29,7 @@ npx create-nx-workspace@latest my-workspace
 2. **Publishable Library**  
    A publishable library can be published to a package registry:
    ```bash
-   nx g @nx/angular:library packages/core-ui --publishable --importPath=@gauzy/core-ui
+   nx g @nx/angular:library packages/ui-core --publishable --importPath=@gauzy/ui-core
    ```
 
 3. **Custom Directory and Path**  
@@ -41,7 +41,7 @@ npx create-nx-workspace@latest my-workspace
 4. **Secondary Entry Point**  
    Add secondary entry points to libraries for modular imports:
    ```bash
-   nx g @nx/angular:library-secondary-entry-point --library=core-ui --name=i18n
+   nx g @nx/angular:library-secondary-entry-point --library=ui-core --name=i18n
    ```
 
 ---
@@ -56,7 +56,7 @@ npx create-nx-workspace@latest my-workspace
 2. **NestJS Application**  
    Create a standalone NestJS application:
    ```bash
-   nx g @nx/nest:application desktop-apii --e2eTestRunner=none
+   nx g @nx/nest:application api --e2eTestRunner=none
    ```
 
 ---
@@ -65,7 +65,7 @@ npx create-nx-workspace@latest my-workspace
 1. **Generate a Basic Module**  
    Add a module to a NestJS project:
    ```bash
-   nx generate @nx/nest:module feature1 --project=coree
+   nx generate @nx/nest:module feature1 --project=my-app-core
    ```
 
 2. **Generate a CRUD Resource**  

@@ -71,3 +71,7 @@ docker run --rm -it ghcr.io/ever-co/gauzy-api
 
 Currently, you need to setup a `.env` file containing all the necessary environment variables. You can use the existing `.env.sample`.
 Set up `.env` using `cp .env.sample .env`.
+
+### Setup Docker
+
+- On Windows, follow instructions on https://docs.docker.com/desktop/setup/install/windows-install

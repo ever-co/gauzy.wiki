@@ -11,7 +11,7 @@ More specifically:
 
 - <https://hub.docker.com/r/everco/gauzy-webapp> - Gauzy UI Image. Pull it with `docker pull everco/gauzy-webapp`.
 
-To build such images on each release (push to our `master` branch), we are using relevant [Github Action](https://github.com/ever-co/gauzy/blob/develop/.github/workflows/docker.yml).
+To build such images on each release (push to our `master` branch), we are using relevant [Github Action](https://github.com/ever-co/ever-gauzy/blob/develop/.github/workflows/docker-build-publish-prod.yml).
 
 ### Using local images
 

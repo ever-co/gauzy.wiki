@@ -5,7 +5,7 @@
 * https://www.youtube.com/watch?v=CzrpsJ1mbzc - Introduction for Developers (covers Ever Gauzy & Ever Demand Platforms, ~30 min)
 * https://www.youtube.com/watch?v=vfz1gQiM-VU - Introduction for DevOps, Deployments, and Self-hosted (~25 min)
 
-Feel free to subscribe to our Youtube channel - https://www.youtube.com/@everco.
+Feel free to subscribe to our YouTube channel - https://www.youtube.com/@everco.
 
 ## About
 
@@ -42,7 +42,7 @@ Feel free to subscribe to our Youtube channel - https://www.youtube.com/@everco.
 
 ## Our Services
 
-Our [Bulgarian R&D company](https://ever.tech) does services for different customers (only on a per-hour basis).  
+Our [Agency](https://ever.tech) does services for different customers (only on a per-hour basis).  
 Please see our agency <https://upwork.com/ag/ever>, where you can invite us to work on your amazing projects.  
 See also our company profile on [LinkedIn](https://www.linkedin.com/company/ever-technologies).
 

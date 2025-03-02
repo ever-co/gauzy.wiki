@@ -1,5 +1,13 @@
 # DigitalOcean Kubernetes
 
+## Detailed Guide
+
+**We recommend reading a good step-by-step guide in our Blog - <https://blog.gauzy.co/setup-ever-gauzy-platform-on-digital-ocean-kubernetes>**
+
+## Additional Details
+
+Below you can find some useful details (which might be part of the blog post or not).
+
 1) Fork Gauzy Platform repo (private or public).
 
 2) Run PostgreSQL DB in DigitalOcean (DO) and create an empty DB. Take connection parameters and add them to your GitHub Secrets into corresponding env vars:

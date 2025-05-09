@@ -56,9 +56,14 @@ See [Debugging Gauzy Desktop Apps](https://github.com/ever-co/ever-gauzy/wiki/De
 
 ### Mac OS
 
-- If you install [ActivityWatch](https://activitywatch.net)[*](https://github.com/ever-co/gauzy/blob/develop/README.md#legal-notice) on MacOS Monterey, please see https://github.com/ActivityWatch/activitywatch/issues/334#issuecomment-1052392579
+1.  **If you get this Error when installing  :** `the app is damaged and you should move it to the trash folder` Run this command in you terminal : 
+> `xattr -cr /Applications/Gauzy\ Desktop\ Timer.app`
 
-- if after installation, the timer does not make a screenshot,
+
+
+2. **If you install [ActivityWatch](https://activitywatch.net)[*](https://github.com/ever-co/gauzy/blob/develop/README.md#legal-notice) on MacOS Monterey**, please see https://github.com/ActivityWatch/activitywatch/issues/334#issuecomment-1052392579
+
+3. **If after installation, the timer does not make a screenshot,**
 
 > - Jump to preferences --> Security & privacy,
 > - If it's already checked, uncheck then check, it will solve you're issue
@@ -83,6 +88,8 @@ See [Debugging Gauzy Desktop Apps](https://github.com/ever-co/ever-gauzy/wiki/De
 - Remove Gauzy Desktop Timer from accessibility by clicking (-) then.
 - Add Gauzy Desktop Timer again to accessibility by clicking (+).
 - Launch Gauzy Desktop Timer and start.
+- if this window keeps popping up even you gave it the permission, execute this command in terminal `tccutil reset Accessibility` and then enable accessibility manually in `System Settings → Privacy & Security → Accessibility`
+
 
 ### Ubuntu / Linux
 

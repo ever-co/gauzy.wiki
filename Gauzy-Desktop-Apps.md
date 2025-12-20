@@ -1,3 +1,41 @@
+## Downloads
+
+Please see the list of Gauzy Apps and Download (Releases) links.
+
+#### Server
+
+[Server Releases](https://github.com/ever-co/ever-gauzy-server/releases)  
+
+[![Get it from the Snap Store](https://snapcraft.io/en/dark/install.svg)](https://snapcraft.io/gauzy-server)
+
+#### API Server
+
+[API Server Releases](https://github.com/ever-co/ever-gauzy-api-server/releases)  
+
+[![Get it from the Snap Store](https://snapcraft.io/en/dark/install.svg)](https://snapcraft.io/gauzy-api-server)
+
+#### Desktop App
+
+[Desktop App Releases](https://github.com/ever-co/ever-gauzy-desktop/releases)  
+
+[![Get it from the Snap Store](https://snapcraft.io/en/dark/install.svg)](https://snapcraft.io/gauzy-desktop)
+
+#### Desktop Timer App
+
+[Desktop Timer App Releases](https://github.com/ever-co/ever-gauzy-desktop-timer/releases)  
+
+[![Get it from the Snap Store](https://snapcraft.io/en/dark/install.svg)](https://snapcraft.io/gauzy-desktop-timer)
+
+#### Desktop Agent
+[Desktop Agent Releases](https://github.com/ever-co/ever-gauzy-agent/releases)  
+
+[![Get it from the Snap Store](https://snapcraft.io/en/dark/install.svg)](https://snapcraft.io/gauzy-agent)
+
+#### Desktop MCP Server
+[Desktop MCP Server Releases](https://github.com/ever-co/ever-gauzy-mcp-server/releases)  
+
+[![Get it from the Snap Store](https://snapcraft.io/en/dark/install.svg)](https://snapcraft.io/gauzy-mcp-server)
+
 ## Desktop App Setup
 
 -   Download the Ever Gauzy Desktop App for your OS from <https://github.com/ever-co/ever-gauzy-desktop/releases> or from official downloads page <https://gauzy.co/downloads>.
